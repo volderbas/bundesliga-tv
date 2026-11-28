@@ -3,6 +3,25 @@
   "spieltage": {
     "11": [
       {
+        "id": 83250,
+        "home": "1. FSV Mainz 05",
+        "away": "1. FC Union Berlin",
+        "score": "",
+        "status": "SCHEDULED",
+        "date": "2026-11-28",
+        "time": "15:30",
+        "goals": [
+          "37' M. Aebischer",
+          "85' P. Tietz",
+          "92' A. Caci"
+        ],
+        "cards": [],
+        "lineups": {
+          "home": [],
+          "away": []
+        }
+      },
+      {
         "id": 83253,
         "home": "SV Werder Bremen",
         "away": "Borussia Mönchengladbach",
@@ -18,21 +37,6 @@
           "85' E. Dinkçi",
           "92' N. Füllkrug"
         ],
-        "cards": [],
-        "lineups": {
-          "home": [],
-          "away": []
-        }
-      },
-      {
-        "id": 83250,
-        "home": "1. FSV Mainz 05",
-        "away": "1. FC Union Berlin",
-        "score": "",
-        "status": "SCHEDULED",
-        "date": "2026-11-28",
-        "time": "15:30",
-        "goals": [],
         "cards": [],
         "lineups": {
           "home": [],
@@ -62,7 +66,13 @@
         "status": "SCHEDULED",
         "date": "2026-11-28",
         "time": "15:30",
-        "goals": [],
+        "goals": [
+          "8' M. Bülter",
+          "16' S. El Mala",
+          "39' M. Bülter",
+          "63' M. Bülter",
+          "68' S. El Mala"
+        ],
         "cards": [],
         "lineups": {
           "home": [],
@@ -77,7 +87,17 @@
         "status": "SCHEDULED",
         "date": "2026-11-28",
         "time": "15:30",
-        "goals": [],
+        "goals": [
+          "21' Jano ter Horst",
+          "39' S. Marino",
+          "49' S. Marino",
+          "55' S. Tigges",
+          "57' S. Marino",
+          "59' A. Aouchiche",
+          "73' D. Zeitler",
+          "85' G. Vidovic",
+          "96' Felix Götze"
+        ],
         "cards": [],
         "lineups": {
           "home": [],
@@ -92,7 +112,10 @@
         "status": "SCHEDULED",
         "date": "2026-11-28",
         "time": "18:30",
-        "goals": [],
+        "goals": [
+          "42' G. Prömel",
+          "47' Younes Ebnoutalib"
+        ],
         "cards": [],
         "lineups": {
           "home": [],
@@ -179,28 +202,33 @@
     },
     {
       "name": "Eintracht Frankfurt",
-      "points": 15,
+      "points": 16,
       "goalDiff": -4
     },
     {
       "name": "VfB Stuttgart",
-      "points": 13,
+      "points": 14,
       "goalDiff": 0
     },
     {
       "name": "1. FC Köln",
       "points": 13,
-      "goalDiff": -1
-    },
-    {
-      "name": "SV 07 Elversberg",
-      "points": 13,
-      "goalDiff": -5
+      "goalDiff": 1
     },
     {
       "name": "SC Paderborn 07",
       "points": 13,
-      "goalDiff": -5
+      "goalDiff": 0
+    },
+    {
+      "name": "1. FSV Mainz 05",
+      "points": 13,
+      "goalDiff": -2
+    },
+    {
+      "name": "SV 07 Elversberg",
+      "points": 13,
+      "goalDiff": -7
     },
     {
       "name": "Hamburger SV",
@@ -218,19 +246,14 @@
       "goalDiff": -2
     },
     {
-      "name": "1. FSV Mainz 05",
-      "points": 10,
-      "goalDiff": -4
+      "name": "FC Schalke 04",
+      "points": 7,
+      "goalDiff": -13
     },
     {
       "name": "1. FC Union Berlin",
-      "points": 10,
-      "goalDiff": -17
-    },
-    {
-      "name": "FC Schalke 04",
       "points": 7,
-      "goalDiff": -8
+      "goalDiff": -19
     },
     {
       "name": "Borussia Mönchengladbach",

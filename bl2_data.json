@@ -50,7 +50,9 @@
         "time": "13:00",
         "goals": [
           "41' J. Brekalo",
-          "50' S. Grønning"
+          "50' S. Grønning",
+          "57' S. Grønning",
+          "64' J. Brekalo"
         ],
         "cards": [],
         "lineups": {
@@ -66,7 +68,10 @@
         "status": "SCHEDULED",
         "date": "2026-11-28",
         "time": "13:00",
-        "goals": [],
+        "goals": [
+          "94' Thomas Keller",
+          "95' Kaan Inanoglu"
+        ],
         "cards": [],
         "lineups": {
           "home": [],
@@ -81,7 +86,11 @@
         "status": "SCHEDULED",
         "date": "2026-11-28",
         "time": "13:00",
-        "goals": [],
+        "goals": [
+          "54' Phil Harres",
+          "66' J. Therkelsen",
+          "68' Lasse Rosenboom"
+        ],
         "cards": [],
         "lineups": {
           "home": [],
@@ -182,6 +191,11 @@
       "goalDiff": -1
     },
     {
+      "name": "Hannover 96",
+      "points": 18,
+      "goalDiff": -4
+    },
+    {
       "name": "DSC Arminia Bielefeld",
       "points": 17,
       "goalDiff": 1
@@ -202,11 +216,6 @@
       "goalDiff": -4
     },
     {
-      "name": "Hannover 96",
-      "points": 15,
-      "goalDiff": -5
-    },
-    {
       "name": "Eintracht Braunschweig",
       "points": 14,
       "goalDiff": -1
@@ -214,7 +223,7 @@
     {
       "name": "VfL Osnabrück",
       "points": 12,
-      "goalDiff": -4
+      "goalDiff": -5
     },
     {
       "name": "SpVgg Greuther Fürth",
