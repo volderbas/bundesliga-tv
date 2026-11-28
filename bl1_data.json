@@ -14,7 +14,9 @@
           "27' K. Diks",
           "38' E. Dinkçi",
           "46' F. Honorat",
-          "78' F. Honorat"
+          "78' F. Honorat",
+          "85' E. Dinkçi",
+          "92' N. Füllkrug"
         ],
         "cards": [],
         "lineups": {
@@ -152,7 +154,7 @@
     },
     {
       "name": "FC Bayern München",
-      "points": 22,
+      "points": 23,
       "goalDiff": 20
     },
     {
@@ -186,9 +188,24 @@
       "goalDiff": 0
     },
     {
+      "name": "1. FC Köln",
+      "points": 13,
+      "goalDiff": -1
+    },
+    {
       "name": "SV 07 Elversberg",
       "points": 13,
-      "goalDiff": -2
+      "goalDiff": -5
+    },
+    {
+      "name": "SC Paderborn 07",
+      "points": 13,
+      "goalDiff": -5
+    },
+    {
+      "name": "Hamburger SV",
+      "points": 13,
+      "goalDiff": -14
     },
     {
       "name": "FC Augsburg",
@@ -201,34 +218,19 @@
       "goalDiff": -2
     },
     {
-      "name": "Hamburger SV",
-      "points": 12,
-      "goalDiff": -14
-    },
-    {
       "name": "1. FSV Mainz 05",
-      "points": 10,
-      "goalDiff": -3
-    },
-    {
-      "name": "1. FC Köln",
       "points": 10,
       "goalDiff": -4
     },
     {
-      "name": "SC Paderborn 07",
+      "name": "1. FC Union Berlin",
       "points": 10,
-      "goalDiff": -7
+      "goalDiff": -17
     },
     {
       "name": "FC Schalke 04",
       "points": 7,
-      "goalDiff": -6
-    },
-    {
-      "name": "1. FC Union Berlin",
-      "points": 7,
-      "goalDiff": -18
+      "goalDiff": -8
     },
     {
       "name": "Borussia Mönchengladbach",
