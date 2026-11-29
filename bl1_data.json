@@ -3,26 +3,6 @@
   "spieltage": {
     "11": [
       {
-        "id": 83247,
-        "home": "VfB Stuttgart",
-        "away": "Eintracht Frankfurt",
-        "score": "",
-        "status": "SCHEDULED",
-        "date": "2026-11-28",
-        "time": "18:30",
-        "goals": [
-          "42' G. Prömel",
-          "47' A. Knauff",
-          "54' L. Jaquez",
-          "62' Younes Ebnoutalib"
-        ],
-        "cards": [],
-        "lineups": {
-          "home": [],
-          "away": []
-        }
-      },
-      {
         "id": 83253,
         "home": "SV Werder Bremen",
         "away": "Borussia Mönchengladbach",
@@ -125,6 +105,26 @@
         }
       },
       {
+        "id": 83247,
+        "home": "VfB Stuttgart",
+        "away": "Eintracht Frankfurt",
+        "score": "",
+        "status": "SCHEDULED",
+        "date": "2026-11-28",
+        "time": "18:30",
+        "goals": [
+          "42' G. Prömel",
+          "47' A. Knauff",
+          "54' L. Jaquez",
+          "62' Younes Ebnoutalib"
+        ],
+        "cards": [],
+        "lineups": {
+          "home": [],
+          "away": []
+        }
+      },
+      {
         "id": 83249,
         "home": "SC Freiburg",
         "away": "RB Leipzig",
@@ -132,7 +132,12 @@
         "status": "SCHEDULED",
         "date": "2026-11-29",
         "time": "15:30",
-        "goals": [],
+        "goals": [
+          "11' I. Matanovic",
+          "43' M. Eggestein",
+          "53' C. Nkunku",
+          "93' C. Baumgartner"
+        ],
         "cards": [],
         "lineups": {
           "home": [],
@@ -147,7 +152,12 @@
         "status": "SCHEDULED",
         "date": "2026-11-29",
         "time": "17:30",
-        "goals": [],
+        "goals": [
+          "12' Y. Keitel",
+          "23' F. Rieder",
+          "34' M. Wolf",
+          "45' J. Bah"
+        ],
         "cards": [],
         "lineups": {
           "home": [],
@@ -162,7 +172,11 @@
         "status": "SCHEDULED",
         "date": "2026-11-29",
         "time": "19:30",
-        "goals": [],
+        "goals": [
+          "8' F. Nmecha",
+          "69' P. Schick",
+          "80' E. Fernández"
+        ],
         "cards": [],
         "lineups": {
           "home": [],
@@ -175,7 +189,7 @@
     {
       "name": "Borussia Dortmund",
       "points": 24,
-      "goalDiff": 10
+      "goalDiff": 9
     },
     {
       "name": "FC Bayern München",
@@ -194,8 +208,8 @@
     },
     {
       "name": "Bayer 04 Leverkusen",
-      "points": 19,
-      "goalDiff": 7
+      "points": 22,
+      "goalDiff": 8
     },
     {
       "name": "SV Werder Bremen",
