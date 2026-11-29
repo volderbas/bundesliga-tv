@@ -105,7 +105,9 @@
         "status": "SCHEDULED",
         "date": "2026-11-28",
         "time": "20:30",
-        "goals": [],
+        "goals": [
+          "72' Mustapha Bundu"
+        ],
         "cards": [],
         "lineups": {
           "home": [],
