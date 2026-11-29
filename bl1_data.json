@@ -3,46 +3,6 @@
   "spieltage": {
     "11": [
       {
-        "id": 83250,
-        "home": "1. FSV Mainz 05",
-        "away": "1. FC Union Berlin",
-        "score": "",
-        "status": "SCHEDULED",
-        "date": "2026-11-28",
-        "time": "15:30",
-        "goals": [
-          "37' M. Aebischer",
-          "85' P. Tietz",
-          "92' A. Caci"
-        ],
-        "cards": [],
-        "lineups": {
-          "home": [],
-          "away": []
-        }
-      },
-      {
-        "id": 83252,
-        "home": "1. FC Köln",
-        "away": "SV 07 Elversberg",
-        "score": "",
-        "status": "SCHEDULED",
-        "date": "2026-11-28",
-        "time": "15:30",
-        "goals": [
-          "8' M. Bülter",
-          "16' S. El Mala",
-          "39' M. Bülter",
-          "63' M. Bülter",
-          "68' S. El Mala"
-        ],
-        "cards": [],
-        "lineups": {
-          "home": [],
-          "away": []
-        }
-      },
-      {
         "id": 83247,
         "home": "VfB Stuttgart",
         "away": "Eintracht Frankfurt",
@@ -85,6 +45,25 @@
         }
       },
       {
+        "id": 83250,
+        "home": "1. FSV Mainz 05",
+        "away": "1. FC Union Berlin",
+        "score": "",
+        "status": "SCHEDULED",
+        "date": "2026-11-28",
+        "time": "15:30",
+        "goals": [
+          "37' M. Aebischer",
+          "85' P. Tietz",
+          "92' A. Caci"
+        ],
+        "cards": [],
+        "lineups": {
+          "home": [],
+          "away": []
+        }
+      },
+      {
         "id": 83251,
         "home": "Hamburger SV",
         "away": "FC Bayern München",
@@ -93,6 +72,27 @@
         "date": "2026-11-28",
         "time": "15:30",
         "goals": [],
+        "cards": [],
+        "lineups": {
+          "home": [],
+          "away": []
+        }
+      },
+      {
+        "id": 83252,
+        "home": "1. FC Köln",
+        "away": "SV 07 Elversberg",
+        "score": "",
+        "status": "SCHEDULED",
+        "date": "2026-11-28",
+        "time": "15:30",
+        "goals": [
+          "8' M. Bülter",
+          "16' S. El Mala",
+          "39' M. Bülter",
+          "63' M. Bülter",
+          "68' S. El Mala"
+        ],
         "cards": [],
         "lineups": {
           "home": [],
@@ -184,12 +184,12 @@
     },
     {
       "name": "SC Freiburg",
-      "points": 22,
+      "points": 23,
       "goalDiff": 11
     },
     {
       "name": "RB Leipzig",
-      "points": 21,
+      "points": 22,
       "goalDiff": 18
     },
     {
@@ -206,6 +206,11 @@
       "name": "Eintracht Frankfurt",
       "points": 16,
       "goalDiff": -4
+    },
+    {
+      "name": "FC Augsburg",
+      "points": 15,
+      "goalDiff": 6
     },
     {
       "name": "VfB Stuttgart",
@@ -238,14 +243,9 @@
       "goalDiff": -14
     },
     {
-      "name": "FC Augsburg",
-      "points": 12,
-      "goalDiff": 2
-    },
-    {
       "name": "TSG Hoffenheim",
       "points": 12,
-      "goalDiff": -2
+      "goalDiff": -6
     },
     {
       "name": "FC Schalke 04",

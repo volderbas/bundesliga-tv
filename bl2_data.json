@@ -168,18 +168,18 @@
       "goalDiff": 24
     },
     {
+      "name": "1. FC Magdeburg",
+      "points": 26,
+      "goalDiff": 13
+    },
+    {
       "name": "1. FC Nürnberg",
       "points": 24,
       "goalDiff": 10
     },
     {
-      "name": "1. FC Magdeburg",
-      "points": 23,
-      "goalDiff": 12
-    },
-    {
       "name": "VfL Wolfsburg",
-      "points": 22,
+      "points": 23,
       "goalDiff": 13
     },
     {
@@ -193,19 +193,24 @@
       "goalDiff": -1
     },
     {
+      "name": "DSC Arminia Bielefeld",
+      "points": 18,
+      "goalDiff": 1
+    },
+    {
       "name": "Hannover 96",
       "points": 18,
       "goalDiff": -4
     },
     {
-      "name": "DSC Arminia Bielefeld",
-      "points": 17,
-      "goalDiff": 1
-    },
-    {
       "name": "VfL Bochum",
       "points": 17,
       "goalDiff": -2
+    },
+    {
+      "name": "Eintracht Braunschweig",
+      "points": 15,
+      "goalDiff": -1
     },
     {
       "name": "FC St. Pauli",
@@ -218,19 +223,14 @@
       "goalDiff": -4
     },
     {
-      "name": "Eintracht Braunschweig",
-      "points": 14,
-      "goalDiff": -1
+      "name": "SpVgg Greuther Fürth",
+      "points": 13,
+      "goalDiff": -7
     },
     {
       "name": "VfL Osnabrück",
       "points": 12,
       "goalDiff": -5
-    },
-    {
-      "name": "SpVgg Greuther Fürth",
-      "points": 12,
-      "goalDiff": -7
     },
     {
       "name": "SV Darmstadt 98",
@@ -250,7 +250,7 @@
     {
       "name": "Energie Cottbus",
       "points": 11,
-      "goalDiff": -6
+      "goalDiff": -7
     }
   ]
 }
