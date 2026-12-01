@@ -3,21 +3,6 @@
   "spieltage": {
     "11": [
       {
-        "id": 83251,
-        "home": "Hamburger SV",
-        "away": "FC Bayern München",
-        "score": "",
-        "status": "SCHEDULED",
-        "date": "2026-11-28",
-        "time": "15:30",
-        "goals": [],
-        "cards": [],
-        "lineups": {
-          "home": [],
-          "away": []
-        }
-      },
-      {
         "id": 83253,
         "home": "SV Werder Bremen",
         "away": "Borussia Mönchengladbach",
@@ -52,6 +37,21 @@
           "85' P. Tietz",
           "92' A. Caci"
         ],
+        "cards": [],
+        "lineups": {
+          "home": [],
+          "away": []
+        }
+      },
+      {
+        "id": 83251,
+        "home": "Hamburger SV",
+        "away": "FC Bayern München",
+        "score": "",
+        "status": "SCHEDULED",
+        "date": "2026-11-28",
+        "time": "15:30",
+        "goals": [],
         "cards": [],
         "lineups": {
           "home": [],

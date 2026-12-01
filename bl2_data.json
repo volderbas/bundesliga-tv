@@ -3,24 +3,6 @@
   "spieltage": {
     "13": [
       {
-        "id": 83717,
-        "home": "Eintracht Braunschweig",
-        "away": "VfL Wolfsburg",
-        "score": "",
-        "status": "SCHEDULED",
-        "date": "2026-11-29",
-        "time": "13:30",
-        "goals": [
-          "80' R. Glatzel",
-          "90' Robin Heusser"
-        ],
-        "cards": [],
-        "lineups": {
-          "home": [],
-          "away": []
-        }
-      },
-      {
         "id": 83707,
         "home": "1. FC Heidenheim 1846",
         "away": "1. FC Nürnberg",
@@ -144,6 +126,24 @@
           "47' Anselmo García MacNulty",
           "77' M. Zukowski",
           "87' Dmytro Bogdanov"
+        ],
+        "cards": [],
+        "lineups": {
+          "home": [],
+          "away": []
+        }
+      },
+      {
+        "id": 83717,
+        "home": "Eintracht Braunschweig",
+        "away": "VfL Wolfsburg",
+        "score": "",
+        "status": "SCHEDULED",
+        "date": "2026-11-29",
+        "time": "13:30",
+        "goals": [
+          "80' R. Glatzel",
+          "90' Robin Heusser"
         ],
         "cards": [],
         "lineups": {
