@@ -1,23 +1,16 @@
 {
-  "current_spieltag": 11,
+  "current_spieltag": 12,
   "spieltage": {
-    "11": [
+    "12": [
       {
-        "id": 83253,
-        "home": "SV Werder Bremen",
-        "away": "Borussia Mönchengladbach",
+        "id": 83255,
+        "home": "FC Bayern München",
+        "away": "SC Paderborn 07",
         "score": "",
         "status": "SCHEDULED",
-        "date": "2026-11-27",
+        "date": "2026-12-04",
         "time": "20:30",
-        "goals": [
-          "27' K. Diks",
-          "38' E. Dinkçi",
-          "46' F. Honorat",
-          "78' F. Honorat",
-          "85' E. Dinkçi",
-          "92' N. Füllkrug"
-        ],
+        "goals": [],
         "cards": [],
         "lineups": {
           "home": [],
@@ -25,31 +18,12 @@
         }
       },
       {
-        "id": 83250,
-        "home": "1. FSV Mainz 05",
-        "away": "1. FC Union Berlin",
+        "id": 83256,
+        "home": "RB Leipzig",
+        "away": "1. FSV Mainz 05",
         "score": "",
         "status": "SCHEDULED",
-        "date": "2026-11-28",
-        "time": "15:30",
-        "goals": [
-          "37' M. Aebischer",
-          "85' P. Tietz",
-          "92' A. Caci"
-        ],
-        "cards": [],
-        "lineups": {
-          "home": [],
-          "away": []
-        }
-      },
-      {
-        "id": 83251,
-        "home": "Hamburger SV",
-        "away": "FC Bayern München",
-        "score": "",
-        "status": "SCHEDULED",
-        "date": "2026-11-28",
+        "date": "2026-12-05",
         "time": "15:30",
         "goals": [],
         "cards": [],
@@ -59,20 +33,14 @@
         }
       },
       {
-        "id": 83252,
-        "home": "1. FC Köln",
-        "away": "SV 07 Elversberg",
+        "id": 83257,
+        "home": "Bayer 04 Leverkusen",
+        "away": "Borussia Mönchengladbach",
         "score": "",
         "status": "SCHEDULED",
-        "date": "2026-11-28",
+        "date": "2026-12-05",
         "time": "15:30",
-        "goals": [
-          "8' M. Bülter",
-          "16' S. El Mala",
-          "39' M. Bülter",
-          "63' M. Bülter",
-          "68' S. El Mala"
-        ],
+        "goals": [],
         "cards": [],
         "lineups": {
           "home": [],
@@ -80,64 +48,14 @@
         }
       },
       {
-        "id": 83254,
-        "home": "SC Paderborn 07",
-        "away": "FC Schalke 04",
-        "score": "",
-        "status": "SCHEDULED",
-        "date": "2026-11-28",
-        "time": "15:30",
-        "goals": [
-          "21' Jano ter Horst",
-          "39' S. Marino",
-          "49' S. Marino",
-          "55' S. Tigges",
-          "57' S. Marino",
-          "59' A. Aouchiche",
-          "73' D. Zeitler",
-          "85' G. Vidovic",
-          "96' Felix Götze"
-        ],
-        "cards": [],
-        "lineups": {
-          "home": [],
-          "away": []
-        }
-      },
-      {
-        "id": 83247,
-        "home": "VfB Stuttgart",
-        "away": "Eintracht Frankfurt",
-        "score": "",
-        "status": "SCHEDULED",
-        "date": "2026-11-28",
-        "time": "18:30",
-        "goals": [
-          "42' G. Prömel",
-          "47' A. Knauff",
-          "54' L. Jaquez",
-          "62' Younes Ebnoutalib"
-        ],
-        "cards": [],
-        "lineups": {
-          "home": [],
-          "away": []
-        }
-      },
-      {
-        "id": 83249,
+        "id": 83258,
         "home": "SC Freiburg",
-        "away": "RB Leipzig",
+        "away": "TSG Hoffenheim",
         "score": "",
         "status": "SCHEDULED",
-        "date": "2026-11-29",
+        "date": "2026-12-05",
         "time": "15:30",
-        "goals": [
-          "11' I. Matanovic",
-          "43' M. Eggestein",
-          "53' C. Nkunku",
-          "93' C. Baumgartner"
-        ],
+        "goals": [],
         "cards": [],
         "lineups": {
           "home": [],
@@ -145,38 +63,74 @@
         }
       },
       {
-        "id": 83248,
-        "home": "TSG Hoffenheim",
-        "away": "FC Augsburg",
+        "id": 83260,
+        "home": "FC Augsburg",
+        "away": "1. FC Köln",
         "score": "",
         "status": "SCHEDULED",
-        "date": "2026-11-29",
+        "date": "2026-12-05",
+        "time": "15:30",
+        "goals": [],
+        "cards": [],
+        "lineups": {
+          "home": [],
+          "away": []
+        }
+      },
+      {
+        "id": 83261,
+        "home": "1. FC Union Berlin",
+        "away": "Hamburger SV",
+        "score": "",
+        "status": "SCHEDULED",
+        "date": "2026-12-05",
+        "time": "15:30",
+        "goals": [],
+        "cards": [],
+        "lineups": {
+          "home": [],
+          "away": []
+        }
+      },
+      {
+        "id": 83259,
+        "home": "Eintracht Frankfurt",
+        "away": "SV Werder Bremen",
+        "score": "",
+        "status": "SCHEDULED",
+        "date": "2026-12-05",
+        "time": "18:30",
+        "goals": [],
+        "cards": [],
+        "lineups": {
+          "home": [],
+          "away": []
+        }
+      },
+      {
+        "id": 83262,
+        "home": "FC Schalke 04",
+        "away": "Borussia Dortmund",
+        "score": "",
+        "status": "SCHEDULED",
+        "date": "2026-12-06",
+        "time": "15:30",
+        "goals": [],
+        "cards": [],
+        "lineups": {
+          "home": [],
+          "away": []
+        }
+      },
+      {
+        "id": 83263,
+        "home": "SV 07 Elversberg",
+        "away": "VfB Stuttgart",
+        "score": "",
+        "status": "SCHEDULED",
+        "date": "2026-12-06",
         "time": "17:30",
-        "goals": [
-          "12' Y. Keitel",
-          "23' F. Rieder",
-          "34' M. Wolf",
-          "45' J. Bah"
-        ],
-        "cards": [],
-        "lineups": {
-          "home": [],
-          "away": []
-        }
-      },
-      {
-        "id": 83246,
-        "home": "Borussia Dortmund",
-        "away": "Bayer 04 Leverkusen",
-        "score": "",
-        "status": "SCHEDULED",
-        "date": "2026-11-29",
-        "time": "19:30",
-        "goals": [
-          "8' F. Nmecha",
-          "69' P. Schick",
-          "80' E. Fernández"
-        ],
+        "goals": [],
         "cards": [],
         "lineups": {
           "home": [],

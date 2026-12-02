@@ -1,21 +1,31 @@
 {
-  "current_spieltag": 13,
+  "current_spieltag": 14,
   "spieltage": {
-    "13": [
+    "14": [
       {
-        "id": 83707,
-        "home": "1. FC Heidenheim 1846",
-        "away": "1. FC Nürnberg",
+        "id": 83733,
+        "home": "1. FC Kaiserslautern",
+        "away": "SpVgg Greuther Fürth",
         "score": "",
         "status": "SCHEDULED",
-        "date": "2026-11-27",
+        "date": "2026-12-05",
+        "time": "13:00",
+        "goals": [],
+        "cards": [],
+        "lineups": {
+          "home": [],
+          "away": []
+        }
+      },
+      {
+        "id": 83741,
+        "home": "DSC Arminia Bielefeld",
+        "away": "Dynamo Dresden",
+        "score": "",
+        "status": "SCHEDULED",
+        "date": "2026-12-04",
         "time": "18:30",
-        "goals": [
-          "13' P. Mainka",
-          "39' M. Costly",
-          "61' B. Zivzivadze",
-          "65' J. Schöppner"
-        ],
+        "goals": [],
         "cards": [],
         "lineups": {
           "home": [],
@@ -23,17 +33,14 @@
         }
       },
       {
-        "id": 83709,
-        "home": "VfL Bochum",
-        "away": "SV Darmstadt 98",
+        "id": 83742,
+        "home": "Energie Cottbus",
+        "away": "VfL Osnabrück",
         "score": "",
         "status": "SCHEDULED",
-        "date": "2026-11-27",
+        "date": "2026-12-04",
         "time": "18:30",
-        "goals": [
-          "81' P. Hofmann",
-          "94' B. Taz"
-        ],
+        "goals": [],
         "cards": [],
         "lineups": {
           "home": [],
@@ -41,19 +48,14 @@
         }
       },
       {
-        "id": 83708,
-        "home": "Hertha BSC",
-        "away": "Karlsruher SC",
+        "id": 83735,
+        "home": "1. FC Nürnberg",
+        "away": "VfL Bochum",
         "score": "",
         "status": "SCHEDULED",
-        "date": "2026-11-28",
+        "date": "2026-12-05",
         "time": "13:00",
-        "goals": [
-          "41' J. Brekalo",
-          "50' S. Grønning",
-          "57' S. Grønning",
-          "64' J. Brekalo"
-        ],
+        "goals": [],
         "cards": [],
         "lineups": {
           "home": [],
@@ -61,17 +63,14 @@
         }
       },
       {
-        "id": 83710,
-        "home": "Dynamo Dresden",
-        "away": "FC St. Pauli",
+        "id": 83738,
+        "home": "Karlsruher SC",
+        "away": "Holstein Kiel",
         "score": "",
         "status": "SCHEDULED",
-        "date": "2026-11-28",
+        "date": "2026-12-05",
         "time": "13:00",
-        "goals": [
-          "94' Thomas Keller",
-          "95' Kaan Inanoglu"
-        ],
+        "goals": [],
         "cards": [],
         "lineups": {
           "home": [],
@@ -79,35 +78,14 @@
         }
       },
       {
-        "id": 83712,
-        "home": "Holstein Kiel",
-        "away": "1. FC Kaiserslautern",
+        "id": 83731,
+        "home": "Hannover 96",
+        "away": "Hertha BSC",
         "score": "",
         "status": "SCHEDULED",
-        "date": "2026-11-28",
-        "time": "13:00",
-        "goals": [
-          "54' Phil Harres",
-          "66' J. Therkelsen",
-          "68' Lasse Rosenboom"
-        ],
-        "cards": [],
-        "lineups": {
-          "home": [],
-          "away": []
-        }
-      },
-      {
-        "id": 83722,
-        "home": "VfL Osnabrück",
-        "away": "Hannover 96",
-        "score": "",
-        "status": "SCHEDULED",
-        "date": "2026-11-28",
+        "date": "2026-12-05",
         "time": "20:30",
-        "goals": [
-          "72' Mustapha Bundu"
-        ],
+        "goals": [],
         "cards": [],
         "lineups": {
           "home": [],
@@ -115,18 +93,14 @@
         }
       },
       {
-        "id": 83715,
-        "home": "1. FC Magdeburg",
-        "away": "Energie Cottbus",
+        "id": 83726,
+        "home": "VfL Wolfsburg",
+        "away": "1. FC Magdeburg",
         "score": "",
         "status": "SCHEDULED",
-        "date": "2026-11-29",
+        "date": "2026-12-06",
         "time": "13:30",
-        "goals": [
-          "47' Anselmo García MacNulty",
-          "77' M. Zukowski",
-          "87' Dmytro Bogdanov"
-        ],
+        "goals": [],
         "cards": [],
         "lineups": {
           "home": [],
@@ -134,17 +108,14 @@
         }
       },
       {
-        "id": 83717,
-        "home": "Eintracht Braunschweig",
-        "away": "VfL Wolfsburg",
+        "id": 83729,
+        "home": "FC St. Pauli",
+        "away": "1. FC Heidenheim 1846",
         "score": "",
         "status": "SCHEDULED",
-        "date": "2026-11-29",
+        "date": "2026-12-06",
         "time": "13:30",
-        "goals": [
-          "80' R. Glatzel",
-          "90' Robin Heusser"
-        ],
+        "goals": [],
         "cards": [],
         "lineups": {
           "home": [],
@@ -152,12 +123,12 @@
         }
       },
       {
-        "id": 83719,
-        "home": "SpVgg Greuther Fürth",
-        "away": "DSC Arminia Bielefeld",
+        "id": 83732,
+        "home": "SV Darmstadt 98",
+        "away": "Eintracht Braunschweig",
         "score": "",
         "status": "SCHEDULED",
-        "date": "2026-11-29",
+        "date": "2026-12-06",
         "time": "13:30",
         "goals": [],
         "cards": [],
