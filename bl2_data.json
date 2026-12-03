@@ -3,21 +3,6 @@
   "spieltage": {
     "14": [
       {
-        "id": 83733,
-        "home": "1. FC Kaiserslautern",
-        "away": "SpVgg Greuther Fürth",
-        "score": "",
-        "status": "SCHEDULED",
-        "date": "2026-12-05",
-        "time": "13:00",
-        "goals": [],
-        "cards": [],
-        "lineups": {
-          "home": [],
-          "away": []
-        }
-      },
-      {
         "id": 83741,
         "home": "DSC Arminia Bielefeld",
         "away": "Dynamo Dresden",
@@ -40,6 +25,21 @@
         "status": "SCHEDULED",
         "date": "2026-12-04",
         "time": "18:30",
+        "goals": [],
+        "cards": [],
+        "lineups": {
+          "home": [],
+          "away": []
+        }
+      },
+      {
+        "id": 83733,
+        "home": "1. FC Kaiserslautern",
+        "away": "SpVgg Greuther Fürth",
+        "score": "",
+        "status": "SCHEDULED",
+        "date": "2026-12-05",
+        "time": "13:00",
         "goals": [],
         "cards": [],
         "lineups": {
