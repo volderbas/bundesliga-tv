@@ -3,21 +3,6 @@
   "spieltage": {
     "12": [
       {
-        "id": 83259,
-        "home": "Eintracht Frankfurt",
-        "away": "SV Werder Bremen",
-        "score": "",
-        "status": "SCHEDULED",
-        "date": "2026-12-05",
-        "time": "18:30",
-        "goals": [],
-        "cards": [],
-        "lineups": {
-          "home": [],
-          "away": []
-        }
-      },
-      {
         "id": 83255,
         "home": "FC Bayern München",
         "away": "SC Paderborn 07",
@@ -100,6 +85,21 @@
         "status": "SCHEDULED",
         "date": "2026-12-05",
         "time": "15:30",
+        "goals": [],
+        "cards": [],
+        "lineups": {
+          "home": [],
+          "away": []
+        }
+      },
+      {
+        "id": 83259,
+        "home": "Eintracht Frankfurt",
+        "away": "SV Werder Bremen",
+        "score": "",
+        "status": "SCHEDULED",
+        "date": "2026-12-05",
+        "time": "18:30",
         "goals": [],
         "cards": [],
         "lineups": {
