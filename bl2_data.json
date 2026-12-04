@@ -25,7 +25,11 @@
         "status": "SCHEDULED",
         "date": "2026-12-04",
         "time": "18:30",
-        "goals": [],
+        "goals": [
+          "10' D. Kyereh",
+          "37' J. Butler",
+          "60' C. Kinsombi"
+        ],
         "cards": [],
         "lineups": {
           "home": [],
@@ -166,14 +170,14 @@
       "goalDiff": 0
     },
     {
+      "name": "DSC Arminia Bielefeld",
+      "points": 19,
+      "goalDiff": 1
+    },
+    {
       "name": "1. FC Heidenheim 1846",
       "points": 19,
       "goalDiff": -1
-    },
-    {
-      "name": "DSC Arminia Bielefeld",
-      "points": 18,
-      "goalDiff": 1
     },
     {
       "name": "Hannover 96",
@@ -186,6 +190,11 @@
       "goalDiff": -2
     },
     {
+      "name": "Dynamo Dresden",
+      "points": 16,
+      "goalDiff": -4
+    },
+    {
       "name": "Eintracht Braunschweig",
       "points": 15,
       "goalDiff": -1
@@ -196,9 +205,9 @@
       "goalDiff": -2
     },
     {
-      "name": "Dynamo Dresden",
-      "points": 15,
-      "goalDiff": -4
+      "name": "Energie Cottbus",
+      "points": 14,
+      "goalDiff": -6
     },
     {
       "name": "SpVgg Greuther Fürth",
@@ -208,7 +217,7 @@
     {
       "name": "VfL Osnabrück",
       "points": 12,
-      "goalDiff": -5
+      "goalDiff": -6
     },
     {
       "name": "SV Darmstadt 98",
@@ -224,11 +233,6 @@
       "name": "Holstein Kiel",
       "points": 11,
       "goalDiff": -3
-    },
-    {
-      "name": "Energie Cottbus",
-      "points": 11,
-      "goalDiff": -7
     }
   ]
 }

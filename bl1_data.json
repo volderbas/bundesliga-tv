@@ -141,14 +141,14 @@
   },
   "tabelle": [
     {
+      "name": "FC Bayern München",
+      "points": 26,
+      "goalDiff": 21
+    },
+    {
       "name": "Borussia Dortmund",
       "points": 24,
       "goalDiff": 9
-    },
-    {
-      "name": "FC Bayern München",
-      "points": 23,
-      "goalDiff": 20
     },
     {
       "name": "SC Freiburg",
@@ -193,7 +193,7 @@
     {
       "name": "SC Paderborn 07",
       "points": 13,
-      "goalDiff": 0
+      "goalDiff": -1
     },
     {
       "name": "1. FSV Mainz 05",
