@@ -44,7 +44,14 @@
         "status": "SCHEDULED",
         "date": "2026-12-05",
         "time": "13:00",
-        "goals": [],
+        "goals": [
+          "Omar Sillah",
+          "31' A. Murphy",
+          "35' F. Ademi",
+          "63' Paul Joly",
+          "76' M. Ritter",
+          "90' D. Srbeny"
+        ],
         "cards": [],
         "lineups": {
           "home": [],
@@ -59,7 +66,12 @@
         "status": "SCHEDULED",
         "date": "2026-12-05",
         "time": "13:00",
-        "goals": [],
+        "goals": [
+          "30' C. Rasmussen",
+          "35' J.Steuckers",
+          "63' G. Holtmann",
+          "90' F. Otto"
+        ],
         "cards": [],
         "lineups": {
           "home": [],
@@ -74,7 +86,9 @@
         "status": "SCHEDULED",
         "date": "2026-12-05",
         "time": "13:00",
-        "goals": [],
+        "goals": [
+          "4' G. Balzi"
+        ],
         "cards": [],
         "lineups": {
           "home": [],
@@ -146,8 +160,8 @@
   "tabelle": [
     {
       "name": "Hertha BSC",
-      "points": 37,
-      "goalDiff": 24
+      "points": 40,
+      "goalDiff": 26
     },
     {
       "name": "1. FC Magdeburg",
@@ -155,9 +169,14 @@
       "goalDiff": 13
     },
     {
+      "name": "1. FC Kaiserslautern",
+      "points": 25,
+      "goalDiff": 1
+    },
+    {
       "name": "1. FC Nürnberg",
       "points": 24,
-      "goalDiff": 10
+      "goalDiff": 8
     },
     {
       "name": "VfL Wolfsburg",
@@ -165,8 +184,8 @@
       "goalDiff": 13
     },
     {
-      "name": "1. FC Kaiserslautern",
-      "points": 22,
+      "name": "VfL Bochum",
+      "points": 20,
       "goalDiff": 0
     },
     {
@@ -182,12 +201,7 @@
     {
       "name": "Hannover 96",
       "points": 18,
-      "goalDiff": -4
-    },
-    {
-      "name": "VfL Bochum",
-      "points": 17,
-      "goalDiff": -2
+      "goalDiff": -6
     },
     {
       "name": "Dynamo Dresden",
@@ -205,6 +219,11 @@
       "goalDiff": -2
     },
     {
+      "name": "Holstein Kiel",
+      "points": 14,
+      "goalDiff": -2
+    },
+    {
       "name": "Energie Cottbus",
       "points": 14,
       "goalDiff": -6
@@ -212,7 +231,7 @@
     {
       "name": "SpVgg Greuther Fürth",
       "points": 13,
-      "goalDiff": -7
+      "goalDiff": -8
     },
     {
       "name": "VfL Osnabrück",
@@ -227,12 +246,7 @@
     {
       "name": "Karlsruher SC",
       "points": 12,
-      "goalDiff": -13
-    },
-    {
-      "name": "Holstein Kiel",
-      "points": 11,
-      "goalDiff": -3
+      "goalDiff": -14
     }
   ]
 }

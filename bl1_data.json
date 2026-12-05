@@ -42,7 +42,12 @@
         "status": "SCHEDULED",
         "date": "2026-12-05",
         "time": "15:30",
-        "goals": [],
+        "goals": [
+          "2' P. Tietz",
+          "10' R. Reitz",
+          "82' Lee Jae-sung",
+          "85' M. Finkgräfe"
+        ],
         "cards": [],
         "lineups": {
           "home": [],
@@ -57,7 +62,12 @@
         "status": "SCHEDULED",
         "date": "2026-12-05",
         "time": "15:30",
-        "goals": [],
+        "goals": [
+          "4' W. Mohya",
+          "80' P. Schick",
+          "89' P. Schick",
+          "96' P. Schick"
+        ],
         "cards": [],
         "lineups": {
           "home": [],
@@ -72,7 +82,10 @@
         "status": "SCHEDULED",
         "date": "2026-12-05",
         "time": "15:30",
-        "goals": [],
+        "goals": [
+          "26' V. Grifo",
+          "37' A. Daghim"
+        ],
         "cards": [],
         "lineups": {
           "home": [],
@@ -87,7 +100,10 @@
         "status": "SCHEDULED",
         "date": "2026-12-05",
         "time": "15:30",
-        "goals": [],
+        "goals": [
+          "75' B. Sosa",
+          "91' J. Simpson-Pusey"
+        ],
         "cards": [],
         "lineups": {
           "home": [],
@@ -102,7 +118,11 @@
         "status": "SCHEDULED",
         "date": "2026-12-05",
         "time": "15:30",
-        "goals": [],
+        "goals": [
+          "17' Fábio Vieira",
+          "20' A. Ilic",
+          "92' N. Capaldo"
+        ],
         "cards": [],
         "lineups": {
           "home": [],
@@ -117,7 +137,11 @@
         "status": "SCHEDULED",
         "date": "2026-12-05",
         "time": "18:30",
-        "goals": [],
+        "goals": [
+          "20' M.Schmetgens",
+          "29' Friend",
+          "64' F. Chaïbi"
+        ],
         "cards": [],
         "lineups": {
           "home": [],
@@ -148,39 +172,49 @@
       "goalDiff": 21
     },
     {
+      "name": "Bayer 04 Leverkusen",
+      "points": 25,
+      "goalDiff": 10
+    },
+    {
+      "name": "SC Freiburg",
+      "points": 24,
+      "goalDiff": 11
+    },
+    {
       "name": "Borussia Dortmund",
       "points": 24,
       "goalDiff": 9
     },
     {
-      "name": "SC Freiburg",
-      "points": 23,
-      "goalDiff": 11
-    },
-    {
       "name": "RB Leipzig",
       "points": 22,
-      "goalDiff": 18
-    },
-    {
-      "name": "Bayer 04 Leverkusen",
-      "points": 22,
-      "goalDiff": 8
+      "goalDiff": 16
     },
     {
       "name": "SV Werder Bremen",
       "points": 19,
-      "goalDiff": 6
+      "goalDiff": 5
     },
     {
       "name": "Eintracht Frankfurt",
-      "points": 16,
-      "goalDiff": -4
+      "points": 19,
+      "goalDiff": -3
     },
     {
       "name": "FC Augsburg",
-      "points": 15,
-      "goalDiff": 6
+      "points": 18,
+      "goalDiff": 8
+    },
+    {
+      "name": "1. FSV Mainz 05",
+      "points": 16,
+      "goalDiff": 0
+    },
+    {
+      "name": "Hamburger SV",
+      "points": 16,
+      "goalDiff": -13
     },
     {
       "name": "VfB Stuttgart",
@@ -190,7 +224,7 @@
     {
       "name": "1. FC Köln",
       "points": 13,
-      "goalDiff": 1
+      "goalDiff": -1
     },
     {
       "name": "SC Paderborn 07",
@@ -198,24 +232,14 @@
       "goalDiff": -1
     },
     {
-      "name": "1. FSV Mainz 05",
+      "name": "TSG Hoffenheim",
       "points": 13,
-      "goalDiff": -2
+      "goalDiff": -6
     },
     {
       "name": "SV 07 Elversberg",
       "points": 13,
       "goalDiff": -7
-    },
-    {
-      "name": "Hamburger SV",
-      "points": 13,
-      "goalDiff": -14
-    },
-    {
-      "name": "TSG Hoffenheim",
-      "points": 12,
-      "goalDiff": -6
     },
     {
       "name": "FC Schalke 04",
@@ -225,12 +249,12 @@
     {
       "name": "1. FC Union Berlin",
       "points": 7,
-      "goalDiff": -19
+      "goalDiff": -20
     },
     {
       "name": "Borussia Mönchengladbach",
       "points": 5,
-      "goalDiff": -14
+      "goalDiff": -16
     }
   ]
 }
