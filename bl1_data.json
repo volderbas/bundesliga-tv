@@ -3,6 +3,21 @@
   "spieltage": {
     "12": [
       {
+        "id": 83262,
+        "home": "FC Schalke 04",
+        "away": "Borussia Dortmund",
+        "score": "",
+        "status": "SCHEDULED",
+        "date": "2026-12-06",
+        "time": "15:30",
+        "goals": [],
+        "cards": [],
+        "lineups": {
+          "home": [],
+          "away": []
+        }
+      },
+      {
         "id": 83255,
         "home": "FC Bayern München",
         "away": "SC Paderborn 07",
@@ -10,7 +25,9 @@
         "status": "SCHEDULED",
         "date": "2026-12-04",
         "time": "20:30",
-        "goals": [],
+        "goals": [
+          "11' M. Olise"
+        ],
         "cards": [],
         "lineups": {
           "home": [],
@@ -100,21 +117,6 @@
         "status": "SCHEDULED",
         "date": "2026-12-05",
         "time": "18:30",
-        "goals": [],
-        "cards": [],
-        "lineups": {
-          "home": [],
-          "away": []
-        }
-      },
-      {
-        "id": 83262,
-        "home": "FC Schalke 04",
-        "away": "Borussia Dortmund",
-        "score": "",
-        "status": "SCHEDULED",
-        "date": "2026-12-06",
-        "time": "15:30",
         "goals": [],
         "cards": [],
         "lineups": {
