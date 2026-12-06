@@ -141,7 +141,9 @@
         "status": "SCHEDULED",
         "date": "2026-12-06",
         "time": "15:30",
-        "goals": [],
+        "goals": [
+          "19' S. Guirassy"
+        ],
         "cards": [],
         "lineups": {
           "home": [],
@@ -167,6 +169,11 @@
   },
   "tabelle": [
     {
+      "name": "Borussia Dortmund",
+      "points": 27,
+      "goalDiff": 10
+    },
+    {
       "name": "FC Bayern München",
       "points": 26,
       "goalDiff": 21
@@ -180,11 +187,6 @@
       "name": "SC Freiburg",
       "points": 24,
       "goalDiff": 11
-    },
-    {
-      "name": "Borussia Dortmund",
-      "points": 24,
-      "goalDiff": 9
     },
     {
       "name": "RB Leipzig",
@@ -212,6 +214,11 @@
       "goalDiff": 0
     },
     {
+      "name": "SV 07 Elversberg",
+      "points": 16,
+      "goalDiff": -4
+    },
+    {
       "name": "Hamburger SV",
       "points": 16,
       "goalDiff": -13
@@ -219,7 +226,7 @@
     {
       "name": "VfB Stuttgart",
       "points": 14,
-      "goalDiff": 0
+      "goalDiff": -3
     },
     {
       "name": "1. FC Köln",
@@ -237,14 +244,9 @@
       "goalDiff": -6
     },
     {
-      "name": "SV 07 Elversberg",
-      "points": 13,
-      "goalDiff": -7
-    },
-    {
       "name": "FC Schalke 04",
       "points": 7,
-      "goalDiff": -13
+      "goalDiff": -14
     },
     {
       "name": "1. FC Union Berlin",
