@@ -103,7 +103,14 @@
         "status": "SCHEDULED",
         "date": "2026-12-05",
         "time": "20:30",
-        "goals": [],
+        "goals": [
+          "15' J. Brekalo",
+          "18' Jón Dagur Thorsteinsson",
+          "74' Ime Okon",
+          "75' O. Adewumi",
+          "86' S. Teitur Thórdarson",
+          "95' L.Weinkauf"
+        ],
         "cards": [],
         "lineups": {
           "home": [],
@@ -160,8 +167,8 @@
   "tabelle": [
     {
       "name": "Hertha BSC",
-      "points": 40,
-      "goalDiff": 26
+      "points": 38,
+      "goalDiff": 24
     },
     {
       "name": "1. FC Magdeburg",
@@ -200,8 +207,8 @@
     },
     {
       "name": "Hannover 96",
-      "points": 18,
-      "goalDiff": -6
+      "points": 19,
+      "goalDiff": -4
     },
     {
       "name": "Dynamo Dresden",
