@@ -3,6 +3,28 @@
   "spieltage": {
     "14": [
       {
+        "id": 83731,
+        "home": "Hannover 96",
+        "away": "Hertha BSC",
+        "score": "",
+        "status": "SCHEDULED",
+        "date": "2026-12-05",
+        "time": "20:30",
+        "goals": [
+          "15' J. Brekalo",
+          "18' Jón Dagur Thorsteinsson",
+          "74' Ime Okon",
+          "75' O. Adewumi",
+          "86' S. Teitur Thórdarson",
+          "95' L.Weinkauf"
+        ],
+        "cards": [],
+        "lineups": {
+          "home": [],
+          "away": []
+        }
+      },
+      {
         "id": 83741,
         "home": "DSC Arminia Bielefeld",
         "away": "Dynamo Dresden",
@@ -88,28 +110,6 @@
         "time": "13:00",
         "goals": [
           "4' G. Balzi"
-        ],
-        "cards": [],
-        "lineups": {
-          "home": [],
-          "away": []
-        }
-      },
-      {
-        "id": 83731,
-        "home": "Hannover 96",
-        "away": "Hertha BSC",
-        "score": "",
-        "status": "SCHEDULED",
-        "date": "2026-12-05",
-        "time": "20:30",
-        "goals": [
-          "15' J. Brekalo",
-          "18' Jón Dagur Thorsteinsson",
-          "74' Ime Okon",
-          "75' O. Adewumi",
-          "86' S. Teitur Thórdarson",
-          "95' L.Weinkauf"
         ],
         "cards": [],
         "lineups": {

@@ -158,7 +158,15 @@
         "status": "SCHEDULED",
         "date": "2026-12-06",
         "time": "17:30",
-        "goals": [],
+        "goals": [
+          "13' Francis Onyeka",
+          "19' Noel Futkeu",
+          "41' Noel Futkeu",
+          "72' M. Krattenmacher",
+          "74' D. Undav",
+          "76' Dženan Pejcinovic",
+          "79' Lasse Günther"
+        ],
         "cards": [],
         "lineups": {
           "home": [],
