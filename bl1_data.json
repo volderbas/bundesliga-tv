@@ -3,6 +3,47 @@
   "spieltage": {
     "12": [
       {
+        "id": 83260,
+        "home": "FC Augsburg",
+        "away": "1. FC Köln",
+        "score": "",
+        "status": "SCHEDULED",
+        "date": "2026-12-05",
+        "time": "15:30",
+        "goals": [
+          "75' B. Sosa",
+          "91' J. Simpson-Pusey"
+        ],
+        "cards": [],
+        "lineups": {
+          "home": [],
+          "away": []
+        }
+      },
+      {
+        "id": 83263,
+        "home": "SV 07 Elversberg",
+        "away": "VfB Stuttgart",
+        "score": "",
+        "status": "SCHEDULED",
+        "date": "2026-12-06",
+        "time": "17:30",
+        "goals": [
+          "13' Francis Onyeka",
+          "19' Noel Futkeu",
+          "41' Noel Futkeu",
+          "72' M. Krattenmacher",
+          "74' D. Undav",
+          "76' Dženan Pejcinovic",
+          "79' Lasse Günther"
+        ],
+        "cards": [],
+        "lineups": {
+          "home": [],
+          "away": []
+        }
+      },
+      {
         "id": 83255,
         "home": "FC Bayern München",
         "away": "SC Paderborn 07",
@@ -78,24 +119,6 @@
         }
       },
       {
-        "id": 83260,
-        "home": "FC Augsburg",
-        "away": "1. FC Köln",
-        "score": "",
-        "status": "SCHEDULED",
-        "date": "2026-12-05",
-        "time": "15:30",
-        "goals": [
-          "75' B. Sosa",
-          "91' J. Simpson-Pusey"
-        ],
-        "cards": [],
-        "lineups": {
-          "home": [],
-          "away": []
-        }
-      },
-      {
         "id": 83261,
         "home": "1. FC Union Berlin",
         "away": "Hamburger SV",
@@ -143,29 +166,6 @@
         "time": "15:30",
         "goals": [
           "19' S. Guirassy"
-        ],
-        "cards": [],
-        "lineups": {
-          "home": [],
-          "away": []
-        }
-      },
-      {
-        "id": 83263,
-        "home": "SV 07 Elversberg",
-        "away": "VfB Stuttgart",
-        "score": "",
-        "status": "SCHEDULED",
-        "date": "2026-12-06",
-        "time": "17:30",
-        "goals": [
-          "13' Francis Onyeka",
-          "19' Noel Futkeu",
-          "41' Noel Futkeu",
-          "72' M. Krattenmacher",
-          "74' D. Undav",
-          "76' Dženan Pejcinovic",
-          "79' Lasse Günther"
         ],
         "cards": [],
         "lineups": {
