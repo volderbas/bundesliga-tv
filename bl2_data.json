@@ -1,14 +1,14 @@
 {
-  "current_spieltag": 14,
+  "current_spieltag": 15,
   "spieltage": {
-    "14": [
+    "15": [
       {
-        "id": 83741,
+        "id": 83747,
         "home": "DSC Arminia Bielefeld",
-        "away": "Dynamo Dresden",
+        "away": "1. FC Kaiserslautern",
         "score": "",
         "status": "SCHEDULED",
-        "date": "2026-12-04",
+        "date": "2026-12-11",
         "time": "18:30",
         "goals": [],
         "cards": [],
@@ -18,18 +18,14 @@
         }
       },
       {
-        "id": 83742,
-        "home": "Energie Cottbus",
-        "away": "VfL Osnabrück",
+        "id": 83748,
+        "home": "1. FC Magdeburg",
+        "away": "1. FC Nürnberg",
         "score": "",
         "status": "SCHEDULED",
-        "date": "2026-12-04",
+        "date": "2026-12-11",
         "time": "18:30",
-        "goals": [
-          "10' D. Kyereh",
-          "37' J. Butler",
-          "60' C. Kinsombi"
-        ],
+        "goals": [],
         "cards": [],
         "lineups": {
           "home": [],
@@ -37,21 +33,14 @@
         }
       },
       {
-        "id": 83733,
-        "home": "1. FC Kaiserslautern",
-        "away": "SpVgg Greuther Fürth",
+        "id": 83743,
+        "home": "Hertha BSC",
+        "away": "SV Darmstadt 98",
         "score": "",
         "status": "SCHEDULED",
-        "date": "2026-12-05",
+        "date": "2026-12-12",
         "time": "13:00",
-        "goals": [
-          "Omar Sillah",
-          "31' A. Murphy",
-          "35' F. Ademi",
-          "63' Paul Joly",
-          "76' M. Ritter",
-          "90' D. Srbeny"
-        ],
+        "goals": [],
         "cards": [],
         "lineups": {
           "home": [],
@@ -59,19 +48,14 @@
         }
       },
       {
-        "id": 83735,
-        "home": "1. FC Nürnberg",
-        "away": "VfL Bochum",
+        "id": 83746,
+        "home": "Holstein Kiel",
+        "away": "Hannover 96",
         "score": "",
         "status": "SCHEDULED",
-        "date": "2026-12-05",
+        "date": "2026-12-12",
         "time": "13:00",
-        "goals": [
-          "30' C. Rasmussen",
-          "35' J.Steuckers",
-          "63' G. Holtmann",
-          "90' F. Otto"
-        ],
+        "goals": [],
         "cards": [],
         "lineups": {
           "home": [],
@@ -79,16 +63,14 @@
         }
       },
       {
-        "id": 83738,
-        "home": "Karlsruher SC",
-        "away": "Holstein Kiel",
+        "id": 83749,
+        "home": "Eintracht Braunschweig",
+        "away": "Karlsruher SC",
         "score": "",
         "status": "SCHEDULED",
-        "date": "2026-12-05",
+        "date": "2026-12-12",
         "time": "13:00",
-        "goals": [
-          "4' G. Balzi"
-        ],
+        "goals": [],
         "cards": [],
         "lineups": {
           "home": [],
@@ -96,21 +78,14 @@
         }
       },
       {
-        "id": 83731,
-        "home": "Hannover 96",
-        "away": "Hertha BSC",
+        "id": 83745,
+        "home": "Dynamo Dresden",
+        "away": "Energie Cottbus",
         "score": "",
         "status": "SCHEDULED",
-        "date": "2026-12-05",
+        "date": "2026-12-12",
         "time": "20:30",
-        "goals": [
-          "15' J. Brekalo",
-          "18' Jón Dagur Thorsteinsson",
-          "74' Ime Okon",
-          "75' O. Adewumi",
-          "86' S. Teitur Thórdarson",
-          "95' L.Weinkauf"
-        ],
+        "goals": [],
         "cards": [],
         "lineups": {
           "home": [],
@@ -118,37 +93,14 @@
         }
       },
       {
-        "id": 83726,
-        "home": "VfL Wolfsburg",
-        "away": "1. FC Magdeburg",
-        "score": "",
-        "status": "SCHEDULED",
-        "date": "2026-12-06",
-        "time": "13:30",
-        "goals": [
-          "34' Chavez",
-          "39' E. Iyoha",
-          "46' B. Atik"
-        ],
-        "cards": [],
-        "lineups": {
-          "home": [],
-          "away": []
-        }
-      },
-      {
-        "id": 83729,
-        "home": "FC St. Pauli",
+        "id": 83744,
+        "home": "VfL Bochum",
         "away": "1. FC Heidenheim 1846",
         "score": "",
         "status": "SCHEDULED",
-        "date": "2026-12-06",
+        "date": "2026-12-13",
         "time": "13:30",
-        "goals": [
-          "39' B. Zivzivadze",
-          "79' D. Nemeth",
-          "86' A.Pyrka"
-        ],
+        "goals": [],
         "cards": [],
         "lineups": {
           "home": [],
@@ -156,16 +108,29 @@
         }
       },
       {
-        "id": 83732,
-        "home": "SV Darmstadt 98",
-        "away": "Eintracht Braunschweig",
+        "id": 83750,
+        "home": "SpVgg Greuther Fürth",
+        "away": "VfL Wolfsburg",
         "score": "",
         "status": "SCHEDULED",
-        "date": "2026-12-06",
+        "date": "2026-12-13",
         "time": "13:30",
-        "goals": [
-          "9' M. Smit"
-        ],
+        "goals": [],
+        "cards": [],
+        "lineups": {
+          "home": [],
+          "away": []
+        }
+      },
+      {
+        "id": 83751,
+        "home": "VfL Osnabrück",
+        "away": "FC St. Pauli",
+        "score": "",
+        "status": "SCHEDULED",
+        "date": "2026-12-13",
+        "time": "13:30",
+        "goals": [],
         "cards": [],
         "lineups": {
           "home": [],

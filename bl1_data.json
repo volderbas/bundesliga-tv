@@ -1,19 +1,16 @@
 {
-  "current_spieltag": 12,
+  "current_spieltag": 13,
   "spieltage": {
-    "12": [
+    "13": [
       {
-        "id": 83260,
-        "home": "FC Augsburg",
-        "away": "1. FC Köln",
+        "id": 83264,
+        "home": "Borussia Dortmund",
+        "away": "FC Augsburg",
         "score": "",
         "status": "SCHEDULED",
-        "date": "2026-12-05",
+        "date": "2026-12-12",
         "time": "15:30",
-        "goals": [
-          "75' B. Sosa",
-          "91' J. Simpson-Pusey"
-        ],
+        "goals": [],
         "cards": [],
         "lineups": {
           "home": [],
@@ -21,59 +18,14 @@
         }
       },
       {
-        "id": 83263,
-        "home": "SV 07 Elversberg",
-        "away": "VfB Stuttgart",
+        "id": 83270,
+        "home": "1. FC Köln",
+        "away": "RB Leipzig",
         "score": "",
         "status": "SCHEDULED",
-        "date": "2026-12-06",
-        "time": "17:30",
-        "goals": [
-          "13' Francis Onyeka",
-          "19' Noel Futkeu",
-          "41' Noel Futkeu",
-          "72' M. Krattenmacher",
-          "74' D. Undav",
-          "76' Dženan Pejcinovic",
-          "79' Lasse Günther"
-        ],
-        "cards": [],
-        "lineups": {
-          "home": [],
-          "away": []
-        }
-      },
-      {
-        "id": 83255,
-        "home": "FC Bayern München",
-        "away": "SC Paderborn 07",
-        "score": "",
-        "status": "SCHEDULED",
-        "date": "2026-12-04",
-        "time": "20:30",
-        "goals": [
-          "11' M. Olise"
-        ],
-        "cards": [],
-        "lineups": {
-          "home": [],
-          "away": []
-        }
-      },
-      {
-        "id": 83256,
-        "home": "RB Leipzig",
-        "away": "1. FSV Mainz 05",
-        "score": "",
-        "status": "SCHEDULED",
-        "date": "2026-12-05",
+        "date": "2026-12-12",
         "time": "15:30",
-        "goals": [
-          "2' P. Tietz",
-          "10' R. Reitz",
-          "82' Lee Jae-sung",
-          "85' M. Finkgräfe"
-        ],
+        "goals": [],
         "cards": [],
         "lineups": {
           "home": [],
@@ -81,75 +33,14 @@
         }
       },
       {
-        "id": 83257,
-        "home": "Bayer 04 Leverkusen",
-        "away": "Borussia Mönchengladbach",
+        "id": 83268,
+        "home": "Borussia Mönchengladbach",
+        "away": "Eintracht Frankfurt",
         "score": "",
         "status": "SCHEDULED",
-        "date": "2026-12-05",
-        "time": "15:30",
-        "goals": [
-          "4' W. Mohya",
-          "80' P. Schick",
-          "89' P. Schick",
-          "96' P. Schick"
-        ],
-        "cards": [],
-        "lineups": {
-          "home": [],
-          "away": []
-        }
-      },
-      {
-        "id": 83258,
-        "home": "SC Freiburg",
-        "away": "TSG Hoffenheim",
-        "score": "",
-        "status": "SCHEDULED",
-        "date": "2026-12-05",
-        "time": "15:30",
-        "goals": [
-          "26' V. Grifo",
-          "37' A. Daghim"
-        ],
-        "cards": [],
-        "lineups": {
-          "home": [],
-          "away": []
-        }
-      },
-      {
-        "id": 83261,
-        "home": "1. FC Union Berlin",
-        "away": "Hamburger SV",
-        "score": "",
-        "status": "SCHEDULED",
-        "date": "2026-12-05",
-        "time": "15:30",
-        "goals": [
-          "17' Fábio Vieira",
-          "20' A. Ilic",
-          "92' N. Capaldo"
-        ],
-        "cards": [],
-        "lineups": {
-          "home": [],
-          "away": []
-        }
-      },
-      {
-        "id": 83259,
-        "home": "Eintracht Frankfurt",
-        "away": "SV Werder Bremen",
-        "score": "",
-        "status": "SCHEDULED",
-        "date": "2026-12-05",
+        "date": "2026-12-12",
         "time": "18:30",
-        "goals": [
-          "20' M.Schmetgens",
-          "29' Marco Friedl",
-          "64' F. Chaïbi"
-        ],
+        "goals": [],
         "cards": [],
         "lineups": {
           "home": [],
@@ -157,16 +48,89 @@
         }
       },
       {
-        "id": 83262,
-        "home": "FC Schalke 04",
-        "away": "Borussia Dortmund",
+        "id": 83266,
+        "home": "TSG Hoffenheim",
+        "away": "FC Bayern München",
         "score": "",
         "status": "SCHEDULED",
-        "date": "2026-12-06",
+        "date": "2026-12-13",
+        "time": "17:30",
+        "goals": [],
+        "cards": [],
+        "lineups": {
+          "home": [],
+          "away": []
+        }
+      },
+      {
+        "id": 83271,
+        "home": "SV Werder Bremen",
+        "away": "Bayer 04 Leverkusen",
+        "score": "",
+        "status": "SCHEDULED",
+        "date": "2026-12-13",
+        "time": "19:30",
+        "goals": [],
+        "cards": [],
+        "lineups": {
+          "home": [],
+          "away": []
+        }
+      },
+      {
+        "id": 83269,
+        "home": "Hamburger SV",
+        "away": "FC Schalke 04",
+        "score": "",
+        "status": "SCHEDULED",
+        "date": "2026-12-11",
+        "time": "20:30",
+        "goals": [],
+        "cards": [],
+        "lineups": {
+          "home": [],
+          "away": []
+        }
+      },
+      {
+        "id": 83265,
+        "home": "VfB Stuttgart",
+        "away": "1. FC Union Berlin",
+        "score": "",
+        "status": "SCHEDULED",
+        "date": "2026-12-12",
         "time": "15:30",
-        "goals": [
-          "19' S. Guirassy"
-        ],
+        "goals": [],
+        "cards": [],
+        "lineups": {
+          "home": [],
+          "away": []
+        }
+      },
+      {
+        "id": 83272,
+        "home": "SC Paderborn 07",
+        "away": "SV 07 Elversberg",
+        "score": "",
+        "status": "SCHEDULED",
+        "date": "2026-12-12",
+        "time": "15:30",
+        "goals": [],
+        "cards": [],
+        "lineups": {
+          "home": [],
+          "away": []
+        }
+      },
+      {
+        "id": 83267,
+        "home": "1. FSV Mainz 05",
+        "away": "SC Freiburg",
+        "score": "",
+        "status": "SCHEDULED",
+        "date": "2026-12-13",
+        "time": "15:30",
+        "goals": [],
         "cards": [],
         "lineups": {
           "home": [],
