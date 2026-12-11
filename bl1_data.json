@@ -3,36 +3,6 @@
   "spieltage": {
     "13": [
       {
-        "id": 83269,
-        "home": "Hamburger SV",
-        "away": "FC Schalke 04",
-        "score": "",
-        "status": "SCHEDULED",
-        "date": "2026-12-11",
-        "time": "20:30",
-        "goals": [],
-        "cards": [],
-        "lineups": {
-          "home": [],
-          "away": []
-        }
-      },
-      {
-        "id": 83264,
-        "home": "Borussia Dortmund",
-        "away": "FC Augsburg",
-        "score": "",
-        "status": "SCHEDULED",
-        "date": "2026-12-12",
-        "time": "15:30",
-        "goals": [],
-        "cards": [],
-        "lineups": {
-          "home": [],
-          "away": []
-        }
-      },
-      {
         "id": 83265,
         "home": "VfB Stuttgart",
         "away": "1. FC Union Berlin",
@@ -136,6 +106,39 @@
           "home": [],
           "away": []
         }
+      },
+      {
+        "id": 83269,
+        "home": "Hamburger SV",
+        "away": "FC Schalke 04",
+        "score": "",
+        "status": "SCHEDULED",
+        "date": "2026-12-11",
+        "time": "20:30",
+        "goals": [
+          "10' K. Karaman",
+          "11' M. Sylla"
+        ],
+        "cards": [],
+        "lineups": {
+          "home": [],
+          "away": []
+        }
+      },
+      {
+        "id": 83264,
+        "home": "Borussia Dortmund",
+        "away": "FC Augsburg",
+        "score": "",
+        "status": "SCHEDULED",
+        "date": "2026-12-12",
+        "time": "15:30",
+        "goals": [],
+        "cards": [],
+        "lineups": {
+          "home": [],
+          "away": []
+        }
       }
     ]
   },
@@ -193,7 +196,7 @@
     {
       "name": "Hamburger SV",
       "points": 16,
-      "goalDiff": -13
+      "goalDiff": -15
     },
     {
       "name": "VfB Stuttgart",
@@ -217,8 +220,8 @@
     },
     {
       "name": "FC Schalke 04",
-      "points": 7,
-      "goalDiff": -14
+      "points": 10,
+      "goalDiff": -12
     },
     {
       "name": "1. FC Union Berlin",

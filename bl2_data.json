@@ -10,7 +10,12 @@
         "status": "SCHEDULED",
         "date": "2026-12-11",
         "time": "18:30",
-        "goals": [],
+        "goals": [
+          "21' Paul Joly",
+          "45' Stefano Russo",
+          "61' D. Min",
+          "90' Bitter"
+        ],
         "cards": [],
         "lineups": {
           "home": [],
@@ -25,7 +30,10 @@
         "status": "SCHEDULED",
         "date": "2026-12-11",
         "time": "18:30",
-        "goals": [],
+        "goals": [
+          "88' F. Michel",
+          "90' R. Lubach"
+        ],
         "cards": [],
         "lineups": {
           "home": [],
@@ -147,17 +155,17 @@
     },
     {
       "name": "1. FC Magdeburg",
-      "points": 29,
+      "points": 30,
       "goalDiff": 16
     },
     {
       "name": "1. FC Kaiserslautern",
-      "points": 25,
+      "points": 26,
       "goalDiff": 1
     },
     {
       "name": "1. FC Nürnberg",
-      "points": 24,
+      "points": 25,
       "goalDiff": 8
     },
     {
@@ -166,14 +174,14 @@
       "goalDiff": 10
     },
     {
+      "name": "DSC Arminia Bielefeld",
+      "points": 20,
+      "goalDiff": 1
+    },
+    {
       "name": "VfL Bochum",
       "points": 20,
       "goalDiff": 0
-    },
-    {
-      "name": "DSC Arminia Bielefeld",
-      "points": 19,
-      "goalDiff": 1
     },
     {
       "name": "1. FC Heidenheim 1846",
