@@ -150,7 +150,7 @@
   "tabelle": [
     {
       "name": "Hertha BSC",
-      "points": 38,
+      "points": 39,
       "goalDiff": 24
     },
     {
@@ -191,7 +191,12 @@
     {
       "name": "Hannover 96",
       "points": 19,
-      "goalDiff": -4
+      "goalDiff": -8
+    },
+    {
+      "name": "Eintracht Braunschweig",
+      "points": 18,
+      "goalDiff": 0
     },
     {
       "name": "FC St. Pauli",
@@ -199,24 +204,19 @@
       "goalDiff": -1
     },
     {
+      "name": "Holstein Kiel",
+      "points": 17,
+      "goalDiff": 2
+    },
+    {
       "name": "Dynamo Dresden",
       "points": 16,
       "goalDiff": -4
     },
     {
-      "name": "Eintracht Braunschweig",
-      "points": 15,
-      "goalDiff": -2
-    },
-    {
       "name": "SV Darmstadt 98",
-      "points": 15,
+      "points": 16,
       "goalDiff": -11
-    },
-    {
-      "name": "Holstein Kiel",
-      "points": 14,
-      "goalDiff": -2
     },
     {
       "name": "Energie Cottbus",
@@ -236,7 +236,7 @@
     {
       "name": "Karlsruher SC",
       "points": 12,
-      "goalDiff": -14
+      "goalDiff": -16
     }
   ]
 }
