@@ -127,7 +127,13 @@
         "status": "SCHEDULED",
         "date": "2026-12-13",
         "time": "13:30",
-        "goals": [],
+        "goals": [
+          "13' B. Zivzivadze",
+          "19' Sean Klaiber",
+          "43' P. Hofmann",
+          "70' A. Vogt",
+          "72' C. Rasmussen"
+        ],
         "cards": [],
         "lineups": {
           "home": [],
@@ -142,7 +148,10 @@
         "status": "SCHEDULED",
         "date": "2026-12-13",
         "time": "13:30",
-        "goals": [],
+        "goals": [
+          "1' F. Reese",
+          "65' A. Bernhardsson"
+        ],
         "cards": [],
         "lineups": {
           "home": [],
@@ -178,6 +187,11 @@
       "goalDiff": 16
     },
     {
+      "name": "VfL Wolfsburg",
+      "points": 26,
+      "goalDiff": 12
+    },
+    {
       "name": "1. FC Kaiserslautern",
       "points": 26,
       "goalDiff": 1
@@ -188,9 +202,9 @@
       "goalDiff": 8
     },
     {
-      "name": "VfL Wolfsburg",
+      "name": "VfL Bochum",
       "points": 23,
-      "goalDiff": 10
+      "goalDiff": 2
     },
     {
       "name": "DSC Arminia Bielefeld",
@@ -198,19 +212,19 @@
       "goalDiff": 1
     },
     {
-      "name": "VfL Bochum",
-      "points": 20,
-      "goalDiff": 0
+      "name": "Dynamo Dresden",
+      "points": 19,
+      "goalDiff": -1
     },
     {
-      "name": "Dynamo Dresden",
+      "name": "FC St. Pauli",
       "points": 19,
       "goalDiff": -1
     },
     {
       "name": "1. FC Heidenheim 1846",
       "points": 19,
-      "goalDiff": -2
+      "goalDiff": -4
     },
     {
       "name": "Hannover 96",
@@ -221,11 +235,6 @@
       "name": "Eintracht Braunschweig",
       "points": 18,
       "goalDiff": 0
-    },
-    {
-      "name": "FC St. Pauli",
-      "points": 18,
-      "goalDiff": -1
     },
     {
       "name": "Holstein Kiel",
@@ -243,14 +252,14 @@
       "goalDiff": -9
     },
     {
-      "name": "SpVgg Greuther Fürth",
+      "name": "VfL Osnabrück",
       "points": 13,
-      "goalDiff": -8
+      "goalDiff": -6
     },
     {
-      "name": "VfL Osnabrück",
-      "points": 12,
-      "goalDiff": -6
+      "name": "SpVgg Greuther Fürth",
+      "points": 13,
+      "goalDiff": -10
     },
     {
       "name": "Karlsruher SC",

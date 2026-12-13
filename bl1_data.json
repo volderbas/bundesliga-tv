@@ -114,7 +114,7 @@
         "date": "2026-12-12",
         "time": "18:30",
         "goals": [
-          "6' Neuhaus",
+          "6' F. Neuhaus",
           "36' Younes Ebnoutalib",
           "67' W. Mohya",
           "79' J. Maluze"
@@ -179,19 +179,19 @@
       "goalDiff": 12
     },
     {
-      "name": "FC Bayern München",
-      "points": 26,
-      "goalDiff": 21
-    },
-    {
       "name": "Bayer 04 Leverkusen",
-      "points": 25,
-      "goalDiff": 10
+      "points": 28,
+      "goalDiff": 13
     },
     {
       "name": "SC Freiburg",
-      "points": 24,
-      "goalDiff": 11
+      "points": 27,
+      "goalDiff": 14
+    },
+    {
+      "name": "FC Bayern München",
+      "points": 26,
+      "goalDiff": 19
     },
     {
       "name": "RB Leipzig",
@@ -206,7 +206,7 @@
     {
       "name": "SV Werder Bremen",
       "points": 19,
-      "goalDiff": 5
+      "goalDiff": 2
     },
     {
       "name": "SV 07 Elversberg",
@@ -231,7 +231,12 @@
     {
       "name": "1. FSV Mainz 05",
       "points": 16,
-      "goalDiff": 0
+      "goalDiff": -3
+    },
+    {
+      "name": "TSG Hoffenheim",
+      "points": 16,
+      "goalDiff": -4
     },
     {
       "name": "Hamburger SV",
@@ -242,11 +247,6 @@
       "name": "SC Paderborn 07",
       "points": 13,
       "goalDiff": -4
-    },
-    {
-      "name": "TSG Hoffenheim",
-      "points": 13,
-      "goalDiff": -6
     },
     {
       "name": "FC Schalke 04",
