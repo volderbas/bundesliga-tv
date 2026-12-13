@@ -48,7 +48,10 @@
         "status": "SCHEDULED",
         "date": "2026-12-12",
         "time": "13:00",
-        "goals": [],
+        "goals": [
+          "6' Jón Dagur Thorsteinsson",
+          "44' M. Papela"
+        ],
         "cards": [],
         "lineups": {
           "home": [],
@@ -63,7 +66,12 @@
         "status": "SCHEDULED",
         "date": "2026-12-12",
         "time": "13:00",
-        "goals": [],
+        "goals": [
+          "15' J. Therkelsen",
+          "32' Phil Harres",
+          "35' Phil Harres",
+          "45' Phil Harres"
+        ],
         "cards": [],
         "lineups": {
           "home": [],
@@ -78,7 +86,14 @@
         "status": "SCHEDULED",
         "date": "2026-12-12",
         "time": "13:00",
-        "goals": [],
+        "goals": [
+          "17' Y. Sturm",
+          "34' R. Heußer",
+          "38' Y. Sturm",
+          "40' Shio Fukuda",
+          "41' F. Flick",
+          "72' L. Egloff"
+        ],
         "cards": [],
         "lineups": {
           "home": [],
@@ -93,7 +108,11 @@
         "status": "SCHEDULED",
         "date": "2026-12-12",
         "time": "20:30",
-        "goals": [],
+        "goals": [
+          "3' S. Straudi",
+          "10' Patrice Covic",
+          "83' J. Lemmer"
+        ],
         "cards": [],
         "lineups": {
           "home": [],
@@ -184,6 +203,11 @@
       "goalDiff": 0
     },
     {
+      "name": "Dynamo Dresden",
+      "points": 19,
+      "goalDiff": -1
+    },
+    {
       "name": "1. FC Heidenheim 1846",
       "points": 19,
       "goalDiff": -2
@@ -209,11 +233,6 @@
       "goalDiff": 2
     },
     {
-      "name": "Dynamo Dresden",
-      "points": 16,
-      "goalDiff": -4
-    },
-    {
       "name": "SV Darmstadt 98",
       "points": 16,
       "goalDiff": -11
@@ -221,7 +240,7 @@
     {
       "name": "Energie Cottbus",
       "points": 14,
-      "goalDiff": -6
+      "goalDiff": -9
     },
     {
       "name": "SpVgg Greuther Fürth",

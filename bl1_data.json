@@ -30,7 +30,14 @@
         "status": "SCHEDULED",
         "date": "2026-12-12",
         "time": "15:30",
-        "goals": [],
+        "goals": [
+          "17' A. Bah",
+          "27' Fabio Silva",
+          "36' F. Nmecha",
+          "41' S. Guirassy",
+          "46' A. Kade",
+          "69' F. Rieder"
+        ],
         "cards": [],
         "lineups": {
           "home": [],
@@ -45,7 +52,11 @@
         "status": "SCHEDULED",
         "date": "2026-12-12",
         "time": "15:30",
-        "goals": [],
+        "goals": [
+          "37' C. Führich",
+          "65' B. El Khannouss",
+          "75' T. Rothe"
+        ],
         "cards": [],
         "lineups": {
           "home": [],
@@ -60,7 +71,13 @@
         "status": "SCHEDULED",
         "date": "2026-12-12",
         "time": "15:30",
-        "goals": [],
+        "goals": [
+          "5' M. Moore",
+          "32' M. Moore",
+          "36' S. El Mala",
+          "46' C. Baumgartner",
+          "73' R. Ache"
+        ],
         "cards": [],
         "lineups": {
           "home": [],
@@ -75,7 +92,13 @@
         "status": "SCHEDULED",
         "date": "2026-12-12",
         "time": "15:30",
-        "goals": [],
+        "goals": [
+          "43' L. Petkov",
+          "46' Francis Onyeka",
+          "49' Noel Futkeu",
+          "51' Francis Onyeka",
+          "81' D. Zeitler"
+        ],
         "cards": [],
         "lineups": {
           "home": [],
@@ -90,7 +113,12 @@
         "status": "SCHEDULED",
         "date": "2026-12-12",
         "time": "18:30",
-        "goals": [],
+        "goals": [
+          "6' Neuhaus",
+          "36' Younes Ebnoutalib",
+          "67' W. Mohya",
+          "79' J. Maluze"
+        ],
         "cards": [],
         "lineups": {
           "home": [],
@@ -147,8 +175,8 @@
   "tabelle": [
     {
       "name": "Borussia Dortmund",
-      "points": 27,
-      "goalDiff": 10
+      "points": 30,
+      "goalDiff": 12
     },
     {
       "name": "FC Bayern München",
@@ -168,7 +196,12 @@
     {
       "name": "RB Leipzig",
       "points": 22,
-      "goalDiff": 16
+      "goalDiff": 13
+    },
+    {
+      "name": "Eintracht Frankfurt",
+      "points": 20,
+      "goalDiff": -3
     },
     {
       "name": "SV Werder Bremen",
@@ -176,14 +209,24 @@
       "goalDiff": 5
     },
     {
-      "name": "Eintracht Frankfurt",
+      "name": "SV 07 Elversberg",
       "points": 19,
-      "goalDiff": -3
+      "goalDiff": -1
     },
     {
       "name": "FC Augsburg",
       "points": 18,
-      "goalDiff": 8
+      "goalDiff": 6
+    },
+    {
+      "name": "VfB Stuttgart",
+      "points": 17,
+      "goalDiff": -2
+    },
+    {
+      "name": "1. FC Köln",
+      "points": 16,
+      "goalDiff": 2
     },
     {
       "name": "1. FSV Mainz 05",
@@ -191,29 +234,14 @@
       "goalDiff": 0
     },
     {
-      "name": "SV 07 Elversberg",
-      "points": 16,
-      "goalDiff": -4
-    },
-    {
       "name": "Hamburger SV",
       "points": 16,
       "goalDiff": -15
     },
     {
-      "name": "VfB Stuttgart",
-      "points": 14,
-      "goalDiff": -3
-    },
-    {
-      "name": "1. FC Köln",
-      "points": 13,
-      "goalDiff": -1
-    },
-    {
       "name": "SC Paderborn 07",
       "points": 13,
-      "goalDiff": -1
+      "goalDiff": -4
     },
     {
       "name": "TSG Hoffenheim",
@@ -228,11 +256,11 @@
     {
       "name": "1. FC Union Berlin",
       "points": 7,
-      "goalDiff": -20
+      "goalDiff": -21
     },
     {
       "name": "Borussia Mönchengladbach",
-      "points": 5,
+      "points": 6,
       "goalDiff": -16
     }
   ]
