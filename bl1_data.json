@@ -1,21 +1,16 @@
 {
-  "current_spieltag": 13,
+  "current_spieltag": 14,
   "spieltage": {
-    "13": [
+    "14": [
       {
-        "id": 83269,
-        "home": "Hamburger SV",
-        "away": "FC Schalke 04",
+        "id": 83273,
+        "home": "FC Bayern München",
+        "away": "SV Werder Bremen",
         "score": "",
         "status": "SCHEDULED",
-        "date": "2026-12-11",
+        "date": "2026-12-18",
         "time": "20:30",
-        "goals": [
-          "10' K. Karaman",
-          "11' M. Sylla",
-          "49' Hee-Chan Hwang",
-          "83' S. Bornauw"
-        ],
+        "goals": [],
         "cards": [],
         "lineups": {
           "home": [],
@@ -23,123 +18,14 @@
         }
       },
       {
-        "id": 83264,
-        "home": "Borussia Dortmund",
-        "away": "FC Augsburg",
-        "score": "",
-        "status": "SCHEDULED",
-        "date": "2026-12-12",
-        "time": "15:30",
-        "goals": [
-          "17' A. Bah",
-          "27' Fabio Silva",
-          "36' F. Nmecha",
-          "41' S. Guirassy",
-          "46' A. Kade",
-          "69' F. Rieder"
-        ],
-        "cards": [],
-        "lineups": {
-          "home": [],
-          "away": []
-        }
-      },
-      {
-        "id": 83265,
-        "home": "VfB Stuttgart",
-        "away": "1. FC Union Berlin",
-        "score": "",
-        "status": "SCHEDULED",
-        "date": "2026-12-12",
-        "time": "15:30",
-        "goals": [
-          "37' C. Führich",
-          "65' B. El Khannouss",
-          "75' T. Rothe"
-        ],
-        "cards": [],
-        "lineups": {
-          "home": [],
-          "away": []
-        }
-      },
-      {
-        "id": 83270,
-        "home": "1. FC Köln",
-        "away": "RB Leipzig",
-        "score": "",
-        "status": "SCHEDULED",
-        "date": "2026-12-12",
-        "time": "15:30",
-        "goals": [
-          "5' M. Moore",
-          "32' M. Moore",
-          "36' S. El Mala",
-          "46' C. Baumgartner",
-          "73' R. Ache"
-        ],
-        "cards": [],
-        "lineups": {
-          "home": [],
-          "away": []
-        }
-      },
-      {
-        "id": 83272,
-        "home": "SC Paderborn 07",
-        "away": "SV 07 Elversberg",
-        "score": "",
-        "status": "SCHEDULED",
-        "date": "2026-12-12",
-        "time": "15:30",
-        "goals": [
-          "43' L. Petkov",
-          "46' Francis Onyeka",
-          "49' Noel Futkeu",
-          "51' Francis Onyeka",
-          "81' D. Zeitler"
-        ],
-        "cards": [],
-        "lineups": {
-          "home": [],
-          "away": []
-        }
-      },
-      {
-        "id": 83268,
-        "home": "Borussia Mönchengladbach",
+        "id": 83275,
+        "home": "Bayer 04 Leverkusen",
         "away": "Eintracht Frankfurt",
         "score": "",
         "status": "SCHEDULED",
-        "date": "2026-12-12",
-        "time": "18:30",
-        "goals": [
-          "6' F. Neuhaus",
-          "36' Younes Ebnoutalib",
-          "67' W. Mohya",
-          "79' J. Maluze"
-        ],
-        "cards": [],
-        "lineups": {
-          "home": [],
-          "away": []
-        }
-      },
-      {
-        "id": 83267,
-        "home": "1. FSV Mainz 05",
-        "away": "SC Freiburg",
-        "score": "",
-        "status": "SCHEDULED",
-        "date": "2026-12-13",
+        "date": "2026-12-19",
         "time": "15:30",
-        "goals": [
-          "1' R. Königsdörffer",
-          "8' I. Matanovic",
-          "35' I. Matanovic",
-          "79' Niklas Beste",
-          "86' Y. Suzuki"
-        ],
+        "goals": [],
         "cards": [],
         "lineups": {
           "home": [],
@@ -147,19 +33,89 @@
         }
       },
       {
-        "id": 83266,
-        "home": "TSG Hoffenheim",
-        "away": "FC Bayern München",
+        "id": 83277,
+        "home": "FC Augsburg",
+        "away": "SC Paderborn 07",
         "score": "",
         "status": "SCHEDULED",
-        "date": "2026-12-13",
+        "date": "2026-12-19",
+        "time": "15:30",
+        "goals": [],
+        "cards": [],
+        "lineups": {
+          "home": [],
+          "away": []
+        }
+      },
+      {
+        "id": 83278,
+        "home": "1. FSV Mainz 05",
+        "away": "1. FC Köln",
+        "score": "",
+        "status": "SCHEDULED",
+        "date": "2026-12-19",
+        "time": "15:30",
+        "goals": [],
+        "cards": [],
+        "lineups": {
+          "home": [],
+          "away": []
+        }
+      },
+      {
+        "id": 83281,
+        "home": "SV 07 Elversberg",
+        "away": "Hamburger SV",
+        "score": "",
+        "status": "SCHEDULED",
+        "date": "2026-12-19",
+        "time": "15:30",
+        "goals": [],
+        "cards": [],
+        "lineups": {
+          "home": [],
+          "away": []
+        }
+      },
+      {
+        "id": 83274,
+        "home": "RB Leipzig",
+        "away": "Borussia Dortmund",
+        "score": "",
+        "status": "SCHEDULED",
+        "date": "2026-12-19",
+        "time": "18:30",
+        "goals": [],
+        "cards": [],
+        "lineups": {
+          "home": [],
+          "away": []
+        }
+      },
+      {
+        "id": 83276,
+        "home": "SC Freiburg",
+        "away": "VfB Stuttgart",
+        "score": "",
+        "status": "SCHEDULED",
+        "date": "2026-12-20",
+        "time": "15:30",
+        "goals": [],
+        "cards": [],
+        "lineups": {
+          "home": [],
+          "away": []
+        }
+      },
+      {
+        "id": 83279,
+        "home": "1. FC Union Berlin",
+        "away": "TSG Hoffenheim",
+        "score": "",
+        "status": "SCHEDULED",
+        "date": "2026-12-20",
         "time": "17:30",
-        "goals": [
-          "19' A. Hlozek",
-          "29' N. Brown",
-          "65' A. Hlozek",
-          "85' F. Asllani"
-        ],
+        "goals": [],
         "cards": [],
         "lineups": {
           "home": [],
@@ -167,18 +123,14 @@
         }
       },
       {
-        "id": 83271,
-        "home": "SV Werder Bremen",
-        "away": "Bayer 04 Leverkusen",
+        "id": 83280,
+        "home": "FC Schalke 04",
+        "away": "Borussia Mönchengladbach",
         "score": "",
         "status": "SCHEDULED",
-        "date": "2026-12-13",
+        "date": "2026-12-20",
         "time": "19:30",
-        "goals": [
-          "26' C. Kofane",
-          "51' A. Moreira",
-          "88' M. Tillman"
-        ],
+        "goals": [],
         "cards": [],
         "lineups": {
           "home": [],
