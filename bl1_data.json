@@ -3,13 +3,13 @@
   "spieltage": {
     "14": [
       {
-        "id": 83275,
-        "home": "Bayer 04 Leverkusen",
-        "away": "Eintracht Frankfurt",
+        "id": 83273,
+        "home": "FC Bayern München",
+        "away": "SV Werder Bremen",
         "score": "",
         "status": "SCHEDULED",
-        "date": "2026-12-19",
-        "time": "15:30",
+        "date": "2026-12-18",
+        "time": "20:30",
         "goals": [],
         "cards": [],
         "lineups": {
@@ -18,13 +18,13 @@
         }
       },
       {
-        "id": 83273,
-        "home": "FC Bayern München",
-        "away": "SV Werder Bremen",
+        "id": 83275,
+        "home": "Bayer 04 Leverkusen",
+        "away": "Eintracht Frankfurt",
         "score": "",
         "status": "SCHEDULED",
-        "date": "2026-12-18",
-        "time": "20:30",
+        "date": "2026-12-19",
+        "time": "15:30",
         "goals": [],
         "cards": [],
         "lineups": {
