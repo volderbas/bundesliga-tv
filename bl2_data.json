@@ -10,7 +10,9 @@
         "status": "SCHEDULED",
         "date": "2026-12-18",
         "time": "18:30",
-        "goals": [],
+        "goals": [
+          "31' Adam Markhiyev"
+        ],
         "cards": [],
         "lineups": {
           "home": [],
@@ -156,14 +158,14 @@
       "goalDiff": 12
     },
     {
+      "name": "1. FC Nürnberg",
+      "points": 26,
+      "goalDiff": 8
+    },
+    {
       "name": "1. FC Kaiserslautern",
       "points": 26,
       "goalDiff": 1
-    },
-    {
-      "name": "1. FC Nürnberg",
-      "points": 25,
-      "goalDiff": 8
     },
     {
       "name": "VfL Bochum",
@@ -203,7 +205,12 @@
     {
       "name": "Holstein Kiel",
       "points": 17,
-      "goalDiff": 2
+      "goalDiff": 1
+    },
+    {
+      "name": "Energie Cottbus",
+      "points": 17,
+      "goalDiff": -8
     },
     {
       "name": "SV Darmstadt 98",
@@ -211,13 +218,8 @@
       "goalDiff": -11
     },
     {
-      "name": "Energie Cottbus",
-      "points": 14,
-      "goalDiff": -9
-    },
-    {
       "name": "VfL Osnabrück",
-      "points": 13,
+      "points": 14,
       "goalDiff": -6
     },
     {

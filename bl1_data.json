@@ -146,6 +146,11 @@
       "goalDiff": 12
     },
     {
+      "name": "FC Bayern München",
+      "points": 29,
+      "goalDiff": 21
+    },
+    {
       "name": "Bayer 04 Leverkusen",
       "points": 28,
       "goalDiff": 13
@@ -154,11 +159,6 @@
       "name": "SC Freiburg",
       "points": 27,
       "goalDiff": 14
-    },
-    {
-      "name": "FC Bayern München",
-      "points": 26,
-      "goalDiff": 19
     },
     {
       "name": "RB Leipzig",
@@ -173,7 +173,7 @@
     {
       "name": "SV Werder Bremen",
       "points": 19,
-      "goalDiff": 2
+      "goalDiff": 0
     },
     {
       "name": "SV 07 Elversberg",
