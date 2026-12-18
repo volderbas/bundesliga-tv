@@ -3,21 +3,6 @@
   "spieltage": {
     "16": [
       {
-        "id": 83760,
-        "home": "1. FC Nürnberg",
-        "away": "VfL Osnabrück",
-        "score": "",
-        "status": "SCHEDULED",
-        "date": "2026-12-18",
-        "time": "18:30",
-        "goals": [],
-        "cards": [],
-        "lineups": {
-          "home": [],
-          "away": []
-        }
-      },
-      {
         "id": 83766,
         "home": "Energie Cottbus",
         "away": "Holstein Kiel",
@@ -33,39 +18,9 @@
         }
       },
       {
-        "id": 83752,
-        "home": "VfL Wolfsburg",
-        "away": "DSC Arminia Bielefeld",
-        "score": "",
-        "status": "SCHEDULED",
-        "date": "2026-12-19",
-        "time": "13:00",
-        "goals": [],
-        "cards": [],
-        "lineups": {
-          "home": [],
-          "away": []
-        }
-      },
-      {
         "id": 83753,
         "home": "FC St. Pauli",
         "away": "Hertha BSC",
-        "score": "",
-        "status": "SCHEDULED",
-        "date": "2026-12-19",
-        "time": "13:00",
-        "goals": [],
-        "cards": [],
-        "lineups": {
-          "home": [],
-          "away": []
-        }
-      },
-      {
-        "id": 83765,
-        "home": "Karlsruher SC",
-        "away": "Dynamo Dresden",
         "score": "",
         "status": "SCHEDULED",
         "date": "2026-12-19",
@@ -93,9 +48,9 @@
         }
       },
       {
-        "id": 83755,
-        "home": "1. FC Heidenheim 1846",
-        "away": "Eintracht Braunschweig",
+        "id": 83756,
+        "home": "Hannover 96",
+        "away": "1. FC Kaiserslautern",
         "score": "",
         "status": "SCHEDULED",
         "date": "2026-12-20",
@@ -108,9 +63,54 @@
         }
       },
       {
-        "id": 83756,
-        "home": "Hannover 96",
-        "away": "1. FC Kaiserslautern",
+        "id": 83760,
+        "home": "1. FC Nürnberg",
+        "away": "VfL Osnabrück",
+        "score": "",
+        "status": "SCHEDULED",
+        "date": "2026-12-18",
+        "time": "18:30",
+        "goals": [],
+        "cards": [],
+        "lineups": {
+          "home": [],
+          "away": []
+        }
+      },
+      {
+        "id": 83752,
+        "home": "VfL Wolfsburg",
+        "away": "DSC Arminia Bielefeld",
+        "score": "",
+        "status": "SCHEDULED",
+        "date": "2026-12-19",
+        "time": "13:00",
+        "goals": [],
+        "cards": [],
+        "lineups": {
+          "home": [],
+          "away": []
+        }
+      },
+      {
+        "id": 83765,
+        "home": "Karlsruher SC",
+        "away": "Dynamo Dresden",
+        "score": "",
+        "status": "SCHEDULED",
+        "date": "2026-12-19",
+        "time": "13:00",
+        "goals": [],
+        "cards": [],
+        "lineups": {
+          "home": [],
+          "away": []
+        }
+      },
+      {
+        "id": 83755,
+        "home": "1. FC Heidenheim 1846",
+        "away": "Eintracht Braunschweig",
         "score": "",
         "status": "SCHEDULED",
         "date": "2026-12-20",
