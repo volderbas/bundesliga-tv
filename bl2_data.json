@@ -3,9 +3,9 @@
   "spieltage": {
     "16": [
       {
-        "id": 83766,
-        "home": "Energie Cottbus",
-        "away": "Holstein Kiel",
+        "id": 83760,
+        "home": "1. FC Nürnberg",
+        "away": "VfL Osnabrück",
         "score": "",
         "status": "SCHEDULED",
         "date": "2026-12-18",
@@ -18,54 +18,9 @@
         }
       },
       {
-        "id": 83753,
-        "home": "FC St. Pauli",
-        "away": "Hertha BSC",
-        "score": "",
-        "status": "SCHEDULED",
-        "date": "2026-12-19",
-        "time": "13:00",
-        "goals": [],
-        "cards": [],
-        "lineups": {
-          "home": [],
-          "away": []
-        }
-      },
-      {
-        "id": 83762,
-        "home": "VfL Bochum",
-        "away": "1. FC Magdeburg",
-        "score": "",
-        "status": "SCHEDULED",
-        "date": "2026-12-19",
-        "time": "20:30",
-        "goals": [],
-        "cards": [],
-        "lineups": {
-          "home": [],
-          "away": []
-        }
-      },
-      {
-        "id": 83756,
-        "home": "Hannover 96",
-        "away": "1. FC Kaiserslautern",
-        "score": "",
-        "status": "SCHEDULED",
-        "date": "2026-12-20",
-        "time": "13:30",
-        "goals": [],
-        "cards": [],
-        "lineups": {
-          "home": [],
-          "away": []
-        }
-      },
-      {
-        "id": 83760,
-        "home": "1. FC Nürnberg",
-        "away": "VfL Osnabrück",
+        "id": 83766,
+        "home": "Energie Cottbus",
+        "away": "Holstein Kiel",
         "score": "",
         "status": "SCHEDULED",
         "date": "2026-12-18",
@@ -93,6 +48,21 @@
         }
       },
       {
+        "id": 83753,
+        "home": "FC St. Pauli",
+        "away": "Hertha BSC",
+        "score": "",
+        "status": "SCHEDULED",
+        "date": "2026-12-19",
+        "time": "13:00",
+        "goals": [],
+        "cards": [],
+        "lineups": {
+          "home": [],
+          "away": []
+        }
+      },
+      {
         "id": 83765,
         "home": "Karlsruher SC",
         "away": "Dynamo Dresden",
@@ -108,9 +78,39 @@
         }
       },
       {
+        "id": 83762,
+        "home": "VfL Bochum",
+        "away": "1. FC Magdeburg",
+        "score": "",
+        "status": "SCHEDULED",
+        "date": "2026-12-19",
+        "time": "20:30",
+        "goals": [],
+        "cards": [],
+        "lineups": {
+          "home": [],
+          "away": []
+        }
+      },
+      {
         "id": 83755,
         "home": "1. FC Heidenheim 1846",
         "away": "Eintracht Braunschweig",
+        "score": "",
+        "status": "SCHEDULED",
+        "date": "2026-12-20",
+        "time": "13:30",
+        "goals": [],
+        "cards": [],
+        "lineups": {
+          "home": [],
+          "away": []
+        }
+      },
+      {
+        "id": 83756,
+        "home": "Hannover 96",
+        "away": "1. FC Kaiserslautern",
         "score": "",
         "status": "SCHEDULED",
         "date": "2026-12-20",
