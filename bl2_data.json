@@ -47,7 +47,10 @@
         "status": "SCHEDULED",
         "date": "2026-12-19",
         "time": "13:00",
-        "goals": [],
+        "goals": [
+          "19' Joel Grodowski",
+          "24' F. Reese"
+        ],
         "cards": [],
         "lineups": {
           "home": [],
@@ -62,7 +65,13 @@
         "status": "SCHEDULED",
         "date": "2026-12-19",
         "time": "13:00",
-        "goals": [],
+        "goals": [
+          "7' Erik Ahlstrand",
+          "46' Jón Dagur Thorsteinsson",
+          "69' R.-J. Jones",
+          "81' S. Grønning",
+          "88' Oluwaseun Victor Adewumi"
+        ],
         "cards": [],
         "lineups": {
           "home": [],
@@ -77,7 +86,15 @@
         "status": "SCHEDULED",
         "date": "2026-12-19",
         "time": "13:00",
-        "goals": [],
+        "goals": [
+          "9' V. Vermeij",
+          "18' Ben Bobzien",
+          "26' M. Franke",
+          "48' R. Wagner",
+          "64' N. Eichinger",
+          "75' N. Eichinger",
+          "87' Aaron Riedel"
+        ],
         "cards": [],
         "lineups": {
           "home": [],
@@ -149,8 +166,8 @@
   "tabelle": [
     {
       "name": "Hertha BSC",
-      "points": 39,
-      "goalDiff": 24
+      "points": 42,
+      "goalDiff": 27
     },
     {
       "name": "1. FC Magdeburg",
@@ -159,7 +176,7 @@
     },
     {
       "name": "VfL Wolfsburg",
-      "points": 26,
+      "points": 27,
       "goalDiff": 12
     },
     {
@@ -178,22 +195,22 @@
       "goalDiff": 2
     },
     {
+      "name": "Dynamo Dresden",
+      "points": 22,
+      "goalDiff": 0
+    },
+    {
       "name": "DSC Arminia Bielefeld",
-      "points": 20,
+      "points": 21,
       "goalDiff": 1
     },
     {
-      "name": "Dynamo Dresden",
+      "name": "1. FC Heidenheim 1846",
       "points": 19,
-      "goalDiff": -1
+      "goalDiff": -4
     },
     {
       "name": "FC St. Pauli",
-      "points": 19,
-      "goalDiff": -1
-    },
-    {
-      "name": "1. FC Heidenheim 1846",
       "points": 19,
       "goalDiff": -4
     },
@@ -235,7 +252,7 @@
     {
       "name": "Karlsruher SC",
       "points": 12,
-      "goalDiff": -16
+      "goalDiff": -17
     }
   ]
 }
