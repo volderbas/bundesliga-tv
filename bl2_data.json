@@ -11,7 +11,10 @@
         "date": "2026-12-18",
         "time": "18:30",
         "goals": [
-          "31' Adam Markhiyev"
+          "31' Adam Markhiyev",
+          "62' Leon Opitz",
+          "69' Leon Opitz",
+          "86' Javier Fernández"
         ],
         "cards": [],
         "lineups": {
@@ -27,7 +30,9 @@
         "status": "SCHEDULED",
         "date": "2026-12-18",
         "time": "18:30",
-        "goals": [],
+        "goals": [
+          "86' J. Butler"
+        ],
         "cards": [],
         "lineups": {
           "home": [],

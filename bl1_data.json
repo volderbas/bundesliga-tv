@@ -10,7 +10,10 @@
         "status": "SCHEDULED",
         "date": "2026-12-18",
         "time": "20:30",
-        "goals": [],
+        "goals": [
+          "13' Luis Díaz",
+          "66' D. Upamecano"
+        ],
         "cards": [],
         "lineups": {
           "home": [],
