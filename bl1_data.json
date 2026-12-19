@@ -29,7 +29,11 @@
         "date": "2026-12-19",
         "time": "15:30",
         "goals": [
-          "11' A. Moreira"
+          "11' A. Moreira",
+          "82' P. Schick",
+          "88' A. Moreira",
+          "90' M. Pimpong",
+          "93' N. Tella"
         ],
         "cards": [],
         "lineups": {
@@ -46,7 +50,11 @@
         "date": "2026-12-19",
         "time": "15:30",
         "goals": [
-          "20' S. Tigges"
+          "20' S. Tigges",
+          "62' M. Gregoritsch",
+          "71' Jano ter Horst",
+          "75' A. Claude-Maurice",
+          "82' M. Pieringer"
         ],
         "cards": [],
         "lineups": {
@@ -65,7 +73,8 @@
         "goals": [
           "4' P. Tietz",
           "11' S. Posch",
-          "21' S. El Mala"
+          "21' S. El Mala",
+          "65' S. Sebulonsen"
         ],
         "cards": [],
         "lineups": {
@@ -81,7 +90,10 @@
         "status": "SCHEDULED",
         "date": "2026-12-19",
         "time": "15:30",
-        "goals": [],
+        "goals": [
+          "49' A. Grønbæk",
+          "52' Francis Onyeka"
+        ],
         "cards": [],
         "lineups": {
           "home": [],
@@ -96,7 +108,10 @@
         "status": "SCHEDULED",
         "date": "2026-12-19",
         "time": "18:30",
-        "goals": [],
+        "goals": [
+          "10' C. Nkunku",
+          "81' C. Nkunku"
+        ],
         "cards": [],
         "lineups": {
           "home": [],
