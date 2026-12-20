@@ -3,27 +3,6 @@
   "spieltage": {
     "16": [
       {
-        "id": 83762,
-        "home": "VfL Bochum",
-        "away": "1. FC Magdeburg",
-        "score": "",
-        "status": "SCHEDULED",
-        "date": "2026-12-19",
-        "time": "20:30",
-        "goals": [
-          "46' M. Zukowski",
-          "58' P. Hofmann",
-          "65' Felipe Chávez",
-          "68' C. Rasmussen",
-          "86' Felipe Chávez"
-        ],
-        "cards": [],
-        "lineups": {
-          "home": [],
-          "away": []
-        }
-      },
-      {
         "id": 83760,
         "home": "1. FC Nürnberg",
         "away": "VfL Osnabrück",
@@ -115,6 +94,27 @@
           "64' N. Eichinger",
           "75' N. Eichinger",
           "87' Aaron Riedel"
+        ],
+        "cards": [],
+        "lineups": {
+          "home": [],
+          "away": []
+        }
+      },
+      {
+        "id": 83762,
+        "home": "VfL Bochum",
+        "away": "1. FC Magdeburg",
+        "score": "",
+        "status": "SCHEDULED",
+        "date": "2026-12-19",
+        "time": "20:30",
+        "goals": [
+          "46' M. Zukowski",
+          "58' P. Hofmann",
+          "65' Felipe Chávez",
+          "68' C. Rasmussen",
+          "86' Felipe Chávez"
         ],
         "cards": [],
         "lineups": {

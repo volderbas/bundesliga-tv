@@ -3,6 +3,21 @@
   "spieltage": {
     "14": [
       {
+        "id": 83280,
+        "home": "FC Schalke 04",
+        "away": "Borussia Mönchengladbach",
+        "score": "",
+        "status": "SCHEDULED",
+        "date": "2026-12-20",
+        "time": "19:30",
+        "goals": [],
+        "cards": [],
+        "lineups": {
+          "home": [],
+          "away": []
+        }
+      },
+      {
         "id": 83273,
         "home": "FC Bayern München",
         "away": "SV Werder Bremen",
@@ -141,21 +156,6 @@
         "status": "SCHEDULED",
         "date": "2026-12-20",
         "time": "17:30",
-        "goals": [],
-        "cards": [],
-        "lineups": {
-          "home": [],
-          "away": []
-        }
-      },
-      {
-        "id": 83280,
-        "home": "FC Schalke 04",
-        "away": "Borussia Mönchengladbach",
-        "score": "",
-        "status": "SCHEDULED",
-        "date": "2026-12-20",
-        "time": "19:30",
         "goals": [],
         "cards": [],
         "lineups": {
