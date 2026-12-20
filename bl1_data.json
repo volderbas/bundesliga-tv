@@ -3,21 +3,6 @@
   "spieltage": {
     "14": [
       {
-        "id": 83280,
-        "home": "FC Schalke 04",
-        "away": "Borussia Mönchengladbach",
-        "score": "",
-        "status": "SCHEDULED",
-        "date": "2026-12-20",
-        "time": "19:30",
-        "goals": [],
-        "cards": [],
-        "lineups": {
-          "home": [],
-          "away": []
-        }
-      },
-      {
         "id": 83273,
         "home": "FC Bayern München",
         "away": "SV Werder Bremen",
@@ -141,7 +126,9 @@
         "status": "SCHEDULED",
         "date": "2026-12-20",
         "time": "15:30",
-        "goals": [],
+        "goals": [
+          "16' Y. Suzuki"
+        ],
         "cards": [],
         "lineups": {
           "home": [],
@@ -162,6 +149,21 @@
           "home": [],
           "away": []
         }
+      },
+      {
+        "id": 83280,
+        "home": "FC Schalke 04",
+        "away": "Borussia Mönchengladbach",
+        "score": "",
+        "status": "SCHEDULED",
+        "date": "2026-12-20",
+        "time": "19:30",
+        "goals": [],
+        "cards": [],
+        "lineups": {
+          "home": [],
+          "away": []
+        }
       }
     ]
   },
@@ -172,6 +174,11 @@
       "goalDiff": 16
     },
     {
+      "name": "SC Freiburg",
+      "points": 30,
+      "goalDiff": 15
+    },
+    {
       "name": "Borussia Dortmund",
       "points": 30,
       "goalDiff": 10
@@ -180,11 +187,6 @@
       "name": "FC Bayern München",
       "points": 29,
       "goalDiff": 21
-    },
-    {
-      "name": "SC Freiburg",
-      "points": 27,
-      "goalDiff": 14
     },
     {
       "name": "RB Leipzig",
@@ -212,14 +214,14 @@
       "goalDiff": 0
     },
     {
+      "name": "TSG Hoffenheim",
+      "points": 19,
+      "goalDiff": -2
+    },
+    {
       "name": "1. FC Köln",
       "points": 17,
       "goalDiff": 2
-    },
-    {
-      "name": "VfB Stuttgart",
-      "points": 17,
-      "goalDiff": -2
     },
     {
       "name": "1. FSV Mainz 05",
@@ -227,14 +229,14 @@
       "goalDiff": -3
     },
     {
+      "name": "VfB Stuttgart",
+      "points": 17,
+      "goalDiff": -3
+    },
+    {
       "name": "Hamburger SV",
       "points": 17,
       "goalDiff": -15
-    },
-    {
-      "name": "TSG Hoffenheim",
-      "points": 16,
-      "goalDiff": -4
     },
     {
       "name": "SC Paderborn 07",
@@ -249,7 +251,7 @@
     {
       "name": "1. FC Union Berlin",
       "points": 7,
-      "goalDiff": -21
+      "goalDiff": -23
     },
     {
       "name": "Borussia Mönchengladbach",

@@ -130,7 +130,13 @@
         "status": "SCHEDULED",
         "date": "2026-12-20",
         "time": "13:30",
-        "goals": [],
+        "goals": [
+          "21' K. Ehlers",
+          "43' P. Hennrich",
+          "59' J. Schöppner",
+          "63' Marcel Costly",
+          "92' Marvin Awuah"
+        ],
         "cards": [],
         "lineups": {
           "home": [],
@@ -145,7 +151,12 @@
         "status": "SCHEDULED",
         "date": "2026-12-20",
         "time": "13:30",
-        "goals": [],
+        "goals": [
+          "11' M. Neubauer",
+          "31' Mário Sauer",
+          "58' M. Hartel",
+          "81' Husseyn Chakroun"
+        ],
         "cards": [],
         "lineups": {
           "home": [],
@@ -160,7 +171,10 @@
         "status": "SCHEDULED",
         "date": "2026-12-20",
         "time": "13:30",
-        "goals": [],
+        "goals": [
+          "8' Marco Richter",
+          "14' Milan Smit"
+        ],
         "cards": [],
         "lineups": {
           "home": [],
@@ -193,7 +207,7 @@
     {
       "name": "1. FC Kaiserslautern",
       "points": 26,
-      "goalDiff": 1
+      "goalDiff": -1
     },
     {
       "name": "VfL Bochum",
@@ -206,14 +220,19 @@
       "goalDiff": 0
     },
     {
+      "name": "1. FC Heidenheim 1846",
+      "points": 22,
+      "goalDiff": -3
+    },
+    {
+      "name": "Hannover 96",
+      "points": 22,
+      "goalDiff": -6
+    },
+    {
       "name": "DSC Arminia Bielefeld",
       "points": 21,
       "goalDiff": 1
-    },
-    {
-      "name": "1. FC Heidenheim 1846",
-      "points": 19,
-      "goalDiff": -4
     },
     {
       "name": "FC St. Pauli",
@@ -221,14 +240,14 @@
       "goalDiff": -4
     },
     {
-      "name": "Hannover 96",
+      "name": "SV Darmstadt 98",
       "points": 19,
-      "goalDiff": -8
+      "goalDiff": -9
     },
     {
       "name": "Eintracht Braunschweig",
       "points": 18,
-      "goalDiff": 0
+      "goalDiff": -1
     },
     {
       "name": "Holstein Kiel",
@@ -241,11 +260,6 @@
       "goalDiff": -8
     },
     {
-      "name": "SV Darmstadt 98",
-      "points": 16,
-      "goalDiff": -11
-    },
-    {
       "name": "VfL Osnabrück",
       "points": 14,
       "goalDiff": -6
@@ -253,7 +267,7 @@
     {
       "name": "SpVgg Greuther Fürth",
       "points": 13,
-      "goalDiff": -10
+      "goalDiff": -12
     },
     {
       "name": "Karlsruher SC",
