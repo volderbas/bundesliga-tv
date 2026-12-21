@@ -3,65 +3,6 @@
   "spieltage": {
     "14": [
       {
-        "id": 83277,
-        "home": "FC Augsburg",
-        "away": "SC Paderborn 07",
-        "score": "",
-        "status": "SCHEDULED",
-        "date": "2026-12-19",
-        "time": "15:30",
-        "goals": [
-          "20' S. Tigges",
-          "62' M. Gregoritsch",
-          "71' Jano ter Horst",
-          "75' A. Claude-Maurice",
-          "82' M. Pieringer"
-        ],
-        "cards": [],
-        "lineups": {
-          "home": [],
-          "away": []
-        }
-      },
-      {
-        "id": 83276,
-        "home": "SC Freiburg",
-        "away": "VfB Stuttgart",
-        "score": "",
-        "status": "SCHEDULED",
-        "date": "2026-12-20",
-        "time": "15:30",
-        "goals": [
-          "16' Y. Suzuki",
-          "48' M. Mittelstädt",
-          "94' K. Goto"
-        ],
-        "cards": [],
-        "lineups": {
-          "home": [],
-          "away": []
-        }
-      },
-      {
-        "id": 83280,
-        "home": "FC Schalke 04",
-        "away": "Borussia Mönchengladbach",
-        "score": "",
-        "status": "SCHEDULED",
-        "date": "2026-12-20",
-        "time": "19:30",
-        "goals": [
-          "30' Hee-Chan Hwang",
-          "50' T. Kleindienst",
-          "94' Mertcan Ayhan"
-        ],
-        "cards": [],
-        "lineups": {
-          "home": [],
-          "away": []
-        }
-      },
-      {
         "id": 83273,
         "home": "FC Bayern München",
         "away": "SV Werder Bremen",
@@ -93,6 +34,27 @@
           "88' A. Moreira",
           "90' M. Pimpong",
           "93' N. Tella"
+        ],
+        "cards": [],
+        "lineups": {
+          "home": [],
+          "away": []
+        }
+      },
+      {
+        "id": 83277,
+        "home": "FC Augsburg",
+        "away": "SC Paderborn 07",
+        "score": "",
+        "status": "SCHEDULED",
+        "date": "2026-12-19",
+        "time": "15:30",
+        "goals": [
+          "20' S. Tigges",
+          "62' M. Gregoritsch",
+          "71' Jano ter Horst",
+          "75' A. Claude-Maurice",
+          "82' M. Pieringer"
         ],
         "cards": [],
         "lineups": {
@@ -157,6 +119,25 @@
         }
       },
       {
+        "id": 83276,
+        "home": "SC Freiburg",
+        "away": "VfB Stuttgart",
+        "score": "",
+        "status": "SCHEDULED",
+        "date": "2026-12-20",
+        "time": "15:30",
+        "goals": [
+          "16' Y. Suzuki",
+          "48' M. Mittelstädt",
+          "94' K. Goto"
+        ],
+        "cards": [],
+        "lineups": {
+          "home": [],
+          "away": []
+        }
+      },
+      {
         "id": 83279,
         "home": "1. FC Union Berlin",
         "away": "TSG Hoffenheim",
@@ -171,6 +152,25 @@
           "64' Vladimir Coufal",
           "79' T. Skarke",
           "90' V. Lässig"
+        ],
+        "cards": [],
+        "lineups": {
+          "home": [],
+          "away": []
+        }
+      },
+      {
+        "id": 83280,
+        "home": "FC Schalke 04",
+        "away": "Borussia Mönchengladbach",
+        "score": "",
+        "status": "SCHEDULED",
+        "date": "2026-12-20",
+        "time": "19:30",
+        "goals": [
+          "30' Hee-Chan Hwang",
+          "50' T. Kleindienst",
+          "94' Mertcan Ayhan"
         ],
         "cards": [],
         "lineups": {
