@@ -3,6 +3,85 @@
   "spieltage": {
     "14": [
       {
+        "id": 83280,
+        "home": "FC Schalke 04",
+        "away": "Borussia Mönchengladbach",
+        "score": "",
+        "status": "SCHEDULED",
+        "date": "2026-12-20",
+        "time": "19:30",
+        "goals": [
+          "30' Hee-Chan Hwang",
+          "50' T. Kleindienst",
+          "94' Mertcan Ayhan"
+        ],
+        "cards": [],
+        "lineups": {
+          "home": [],
+          "away": []
+        }
+      },
+      {
+        "id": 83273,
+        "home": "FC Bayern München",
+        "away": "SV Werder Bremen",
+        "score": "",
+        "status": "SCHEDULED",
+        "date": "2026-12-18",
+        "time": "20:30",
+        "goals": [
+          "13' Luis Díaz",
+          "66' D. Upamecano"
+        ],
+        "cards": [],
+        "lineups": {
+          "home": [],
+          "away": []
+        }
+      },
+      {
+        "id": 83275,
+        "home": "Bayer 04 Leverkusen",
+        "away": "Eintracht Frankfurt",
+        "score": "",
+        "status": "SCHEDULED",
+        "date": "2026-12-19",
+        "time": "15:30",
+        "goals": [
+          "11' A. Moreira",
+          "82' P. Schick",
+          "88' A. Moreira",
+          "90' M. Pimpong",
+          "93' N. Tella"
+        ],
+        "cards": [],
+        "lineups": {
+          "home": [],
+          "away": []
+        }
+      },
+      {
+        "id": 83277,
+        "home": "FC Augsburg",
+        "away": "SC Paderborn 07",
+        "score": "",
+        "status": "SCHEDULED",
+        "date": "2026-12-19",
+        "time": "15:30",
+        "goals": [
+          "20' S. Tigges",
+          "62' M. Gregoritsch",
+          "71' Jano ter Horst",
+          "75' A. Claude-Maurice",
+          "82' M. Pieringer"
+        ],
+        "cards": [],
+        "lineups": {
+          "home": [],
+          "away": []
+        }
+      },
+      {
         "id": 83278,
         "home": "1. FSV Mainz 05",
         "away": "1. FC Köln",
@@ -92,85 +171,6 @@
           "64' Vladimir Coufal",
           "79' T. Skarke",
           "90' V. Lässig"
-        ],
-        "cards": [],
-        "lineups": {
-          "home": [],
-          "away": []
-        }
-      },
-      {
-        "id": 83280,
-        "home": "FC Schalke 04",
-        "away": "Borussia Mönchengladbach",
-        "score": "",
-        "status": "SCHEDULED",
-        "date": "2026-12-20",
-        "time": "19:30",
-        "goals": [
-          "30' Hee-Chan Hwang",
-          "50' T. Kleindienst",
-          "94' Mertcan Ayhan"
-        ],
-        "cards": [],
-        "lineups": {
-          "home": [],
-          "away": []
-        }
-      },
-      {
-        "id": 83273,
-        "home": "FC Bayern München",
-        "away": "SV Werder Bremen",
-        "score": "",
-        "status": "SCHEDULED",
-        "date": "2026-12-18",
-        "time": "20:30",
-        "goals": [
-          "13' Luis Díaz",
-          "66' D. Upamecano"
-        ],
-        "cards": [],
-        "lineups": {
-          "home": [],
-          "away": []
-        }
-      },
-      {
-        "id": 83275,
-        "home": "Bayer 04 Leverkusen",
-        "away": "Eintracht Frankfurt",
-        "score": "",
-        "status": "SCHEDULED",
-        "date": "2026-12-19",
-        "time": "15:30",
-        "goals": [
-          "11' A. Moreira",
-          "82' P. Schick",
-          "88' A. Moreira",
-          "90' M. Pimpong",
-          "93' N. Tella"
-        ],
-        "cards": [],
-        "lineups": {
-          "home": [],
-          "away": []
-        }
-      },
-      {
-        "id": 83277,
-        "home": "FC Augsburg",
-        "away": "SC Paderborn 07",
-        "score": "",
-        "status": "SCHEDULED",
-        "date": "2026-12-19",
-        "time": "15:30",
-        "goals": [
-          "20' S. Tigges",
-          "62' M. Gregoritsch",
-          "71' Jano ter Horst",
-          "75' A. Claude-Maurice",
-          "82' M. Pieringer"
         ],
         "cards": [],
         "lineups": {
