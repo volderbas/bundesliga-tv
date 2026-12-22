@@ -3,25 +3,6 @@
   "spieltage": {
     "14": [
       {
-        "id": 83280,
-        "home": "FC Schalke 04",
-        "away": "Borussia Mönchengladbach",
-        "score": "",
-        "status": "SCHEDULED",
-        "date": "2026-12-20",
-        "time": "19:30",
-        "goals": [
-          "30' Hee-Chan Hwang",
-          "50' T. Kleindienst",
-          "94' Mertcan Ayhan"
-        ],
-        "cards": [],
-        "lineups": {
-          "home": [],
-          "away": []
-        }
-      },
-      {
         "id": 83273,
         "home": "FC Bayern München",
         "away": "SV Werder Bremen",
@@ -171,6 +152,25 @@
           "64' Vladimir Coufal",
           "79' T. Skarke",
           "90' V. Lässig"
+        ],
+        "cards": [],
+        "lineups": {
+          "home": [],
+          "away": []
+        }
+      },
+      {
+        "id": 83280,
+        "home": "FC Schalke 04",
+        "away": "Borussia Mönchengladbach",
+        "score": "",
+        "status": "SCHEDULED",
+        "date": "2026-12-20",
+        "time": "19:30",
+        "goals": [
+          "30' Hee-Chan Hwang",
+          "50' T. Kleindienst",
+          "94' Mertcan Ayhan"
         ],
         "cards": [],
         "lineups": {
