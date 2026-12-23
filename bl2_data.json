@@ -3,6 +3,64 @@
   "spieltage": {
     "16": [
       {
+        "id": 83766,
+        "home": "Energie Cottbus",
+        "away": "Holstein Kiel",
+        "score": "",
+        "status": "SCHEDULED",
+        "date": "2026-12-18",
+        "time": "18:30",
+        "goals": [
+          "86' J. Butler"
+        ],
+        "cards": [],
+        "lineups": {
+          "home": [],
+          "away": []
+        }
+      },
+      {
+        "id": 83762,
+        "home": "VfL Bochum",
+        "away": "1. FC Magdeburg",
+        "score": "",
+        "status": "SCHEDULED",
+        "date": "2026-12-19",
+        "time": "20:30",
+        "goals": [
+          "46' M. Zukowski",
+          "58' P. Hofmann",
+          "65' Felipe Chávez",
+          "68' C. Rasmussen",
+          "86' Felipe Chávez"
+        ],
+        "cards": [],
+        "lineups": {
+          "home": [],
+          "away": []
+        }
+      },
+      {
+        "id": 83756,
+        "home": "Hannover 96",
+        "away": "1. FC Kaiserslautern",
+        "score": "",
+        "status": "SCHEDULED",
+        "date": "2026-12-20",
+        "time": "13:30",
+        "goals": [
+          "11' M. Neubauer",
+          "31' Mário Sauer",
+          "58' M. Hartel",
+          "81' Husseyn Chakroun"
+        ],
+        "cards": [],
+        "lineups": {
+          "home": [],
+          "away": []
+        }
+      },
+      {
         "id": 83760,
         "home": "1. FC Nürnberg",
         "away": "VfL Osnabrück",
@@ -15,23 +73,6 @@
           "62' Leon Opitz",
           "69' Leon Opitz",
           "86' Javier Fernández"
-        ],
-        "cards": [],
-        "lineups": {
-          "home": [],
-          "away": []
-        }
-      },
-      {
-        "id": 83766,
-        "home": "Energie Cottbus",
-        "away": "Holstein Kiel",
-        "score": "",
-        "status": "SCHEDULED",
-        "date": "2026-12-18",
-        "time": "18:30",
-        "goals": [
-          "86' J. Butler"
         ],
         "cards": [],
         "lineups": {
@@ -102,27 +143,6 @@
         }
       },
       {
-        "id": 83762,
-        "home": "VfL Bochum",
-        "away": "1. FC Magdeburg",
-        "score": "",
-        "status": "SCHEDULED",
-        "date": "2026-12-19",
-        "time": "20:30",
-        "goals": [
-          "46' M. Zukowski",
-          "58' P. Hofmann",
-          "65' Felipe Chávez",
-          "68' C. Rasmussen",
-          "86' Felipe Chávez"
-        ],
-        "cards": [],
-        "lineups": {
-          "home": [],
-          "away": []
-        }
-      },
-      {
         "id": 83755,
         "home": "1. FC Heidenheim 1846",
         "away": "Eintracht Braunschweig",
@@ -136,26 +156,6 @@
           "59' J. Schöppner",
           "63' Marcel Costly",
           "92' Marvin Awuah"
-        ],
-        "cards": [],
-        "lineups": {
-          "home": [],
-          "away": []
-        }
-      },
-      {
-        "id": 83756,
-        "home": "Hannover 96",
-        "away": "1. FC Kaiserslautern",
-        "score": "",
-        "status": "SCHEDULED",
-        "date": "2026-12-20",
-        "time": "13:30",
-        "goals": [
-          "11' M. Neubauer",
-          "31' Mário Sauer",
-          "58' M. Hartel",
-          "81' Husseyn Chakroun"
         ],
         "cards": [],
         "lineups": {
