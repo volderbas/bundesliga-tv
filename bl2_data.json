@@ -23,68 +23,6 @@
         }
       },
       {
-        "id": 83753,
-        "home": "FC St. Pauli",
-        "away": "Hertha BSC",
-        "score": "",
-        "status": "SCHEDULED",
-        "date": "2026-12-19",
-        "time": "13:00",
-        "goals": [
-          "7' Erik Ahlstrand",
-          "46' Jón Dagur Thorsteinsson",
-          "69' R.-J. Jones",
-          "81' S. Grønning",
-          "88' Oluwaseun Victor Adewumi"
-        ],
-        "cards": [],
-        "lineups": {
-          "home": [],
-          "away": []
-        }
-      },
-      {
-        "id": 83762,
-        "home": "VfL Bochum",
-        "away": "1. FC Magdeburg",
-        "score": "",
-        "status": "SCHEDULED",
-        "date": "2026-12-19",
-        "time": "20:30",
-        "goals": [
-          "46' M. Zukowski",
-          "58' P. Hofmann",
-          "65' Felipe Chávez",
-          "68' C. Rasmussen",
-          "86' Felipe Chávez"
-        ],
-        "cards": [],
-        "lineups": {
-          "home": [],
-          "away": []
-        }
-      },
-      {
-        "id": 83756,
-        "home": "Hannover 96",
-        "away": "1. FC Kaiserslautern",
-        "score": "",
-        "status": "SCHEDULED",
-        "date": "2026-12-20",
-        "time": "13:30",
-        "goals": [
-          "11' M. Neubauer",
-          "31' Mário Sauer",
-          "58' M. Hartel",
-          "81' Husseyn Chakroun"
-        ],
-        "cards": [],
-        "lineups": {
-          "home": [],
-          "away": []
-        }
-      },
-      {
         "id": 83766,
         "home": "Energie Cottbus",
         "away": "Holstein Kiel",
@@ -120,6 +58,27 @@
         }
       },
       {
+        "id": 83753,
+        "home": "FC St. Pauli",
+        "away": "Hertha BSC",
+        "score": "",
+        "status": "SCHEDULED",
+        "date": "2026-12-19",
+        "time": "13:00",
+        "goals": [
+          "7' Erik Ahlstrand",
+          "46' Jón Dagur Thorsteinsson",
+          "69' R.-J. Jones",
+          "81' S. Grønning",
+          "88' Oluwaseun Victor Adewumi"
+        ],
+        "cards": [],
+        "lineups": {
+          "home": [],
+          "away": []
+        }
+      },
+      {
         "id": 83765,
         "home": "Karlsruher SC",
         "away": "Dynamo Dresden",
@@ -143,6 +102,27 @@
         }
       },
       {
+        "id": 83762,
+        "home": "VfL Bochum",
+        "away": "1. FC Magdeburg",
+        "score": "",
+        "status": "SCHEDULED",
+        "date": "2026-12-19",
+        "time": "20:30",
+        "goals": [
+          "46' M. Zukowski",
+          "58' P. Hofmann",
+          "65' Felipe Chávez",
+          "68' C. Rasmussen",
+          "86' Felipe Chávez"
+        ],
+        "cards": [],
+        "lineups": {
+          "home": [],
+          "away": []
+        }
+      },
+      {
         "id": 83755,
         "home": "1. FC Heidenheim 1846",
         "away": "Eintracht Braunschweig",
@@ -156,6 +136,26 @@
           "59' J. Schöppner",
           "63' Marcel Costly",
           "92' Marvin Awuah"
+        ],
+        "cards": [],
+        "lineups": {
+          "home": [],
+          "away": []
+        }
+      },
+      {
+        "id": 83756,
+        "home": "Hannover 96",
+        "away": "1. FC Kaiserslautern",
+        "score": "",
+        "status": "SCHEDULED",
+        "date": "2026-12-20",
+        "time": "13:30",
+        "goals": [
+          "11' M. Neubauer",
+          "31' Mário Sauer",
+          "58' M. Hartel",
+          "81' Husseyn Chakroun"
         ],
         "cards": [],
         "lineups": {
