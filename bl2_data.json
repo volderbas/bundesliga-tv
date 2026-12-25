@@ -3,6 +3,26 @@
   "spieltage": {
     "16": [
       {
+        "id": 83756,
+        "home": "Hannover 96",
+        "away": "1. FC Kaiserslautern",
+        "score": "",
+        "status": "SCHEDULED",
+        "date": "2026-12-20",
+        "time": "13:30",
+        "goals": [
+          "11' M. Neubauer",
+          "31' Mário Sauer",
+          "58' M. Hartel",
+          "81' Husseyn Chakroun"
+        ],
+        "cards": [],
+        "lineups": {
+          "home": [],
+          "away": []
+        }
+      },
+      {
         "id": 83760,
         "home": "1. FC Nürnberg",
         "away": "VfL Osnabrück",
@@ -136,26 +156,6 @@
           "59' J. Schöppner",
           "63' Marcel Costly",
           "92' Marvin Awuah"
-        ],
-        "cards": [],
-        "lineups": {
-          "home": [],
-          "away": []
-        }
-      },
-      {
-        "id": 83756,
-        "home": "Hannover 96",
-        "away": "1. FC Kaiserslautern",
-        "score": "",
-        "status": "SCHEDULED",
-        "date": "2026-12-20",
-        "time": "13:30",
-        "goals": [
-          "11' M. Neubauer",
-          "31' Mário Sauer",
-          "58' M. Hartel",
-          "81' Husseyn Chakroun"
         ],
         "cards": [],
         "lineups": {
