@@ -3,25 +3,6 @@
   "spieltage": {
     "14": [
       {
-        "id": 83276,
-        "home": "SC Freiburg",
-        "away": "VfB Stuttgart",
-        "score": "",
-        "status": "SCHEDULED",
-        "date": "2026-12-20",
-        "time": "15:30",
-        "goals": [
-          "16' Y. Suzuki",
-          "48' M. Mittelstädt",
-          "94' K. Goto"
-        ],
-        "cards": [],
-        "lineups": {
-          "home": [],
-          "away": []
-        }
-      },
-      {
         "id": 83273,
         "home": "FC Bayern München",
         "away": "SV Werder Bremen",
@@ -130,6 +111,25 @@
         "goals": [
           "10' C. Nkunku",
           "81' C. Nkunku"
+        ],
+        "cards": [],
+        "lineups": {
+          "home": [],
+          "away": []
+        }
+      },
+      {
+        "id": 83276,
+        "home": "SC Freiburg",
+        "away": "VfB Stuttgart",
+        "score": "",
+        "status": "SCHEDULED",
+        "date": "2026-12-20",
+        "time": "15:30",
+        "goals": [
+          "16' Y. Suzuki",
+          "48' M. Mittelstädt",
+          "94' K. Goto"
         ],
         "cards": [],
         "lineups": {
