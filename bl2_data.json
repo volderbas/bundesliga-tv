@@ -3,27 +3,6 @@
   "spieltage": {
     "16": [
       {
-        "id": 83755,
-        "home": "1. FC Heidenheim 1846",
-        "away": "Eintracht Braunschweig",
-        "score": "",
-        "status": "SCHEDULED",
-        "date": "2026-12-20",
-        "time": "13:30",
-        "goals": [
-          "21' K. Ehlers",
-          "43' P. Hennrich",
-          "59' J. Schöppner",
-          "63' Marcel Costly",
-          "92' Marvin Awuah"
-        ],
-        "cards": [],
-        "lineups": {
-          "home": [],
-          "away": []
-        }
-      },
-      {
         "id": 83760,
         "home": "1. FC Nürnberg",
         "away": "VfL Osnabrück",
@@ -136,6 +115,27 @@
           "65' Felipe Chávez",
           "68' C. Rasmussen",
           "86' Felipe Chávez"
+        ],
+        "cards": [],
+        "lineups": {
+          "home": [],
+          "away": []
+        }
+      },
+      {
+        "id": 83755,
+        "home": "1. FC Heidenheim 1846",
+        "away": "Eintracht Braunschweig",
+        "score": "",
+        "status": "SCHEDULED",
+        "date": "2026-12-20",
+        "time": "13:30",
+        "goals": [
+          "21' K. Ehlers",
+          "43' P. Hennrich",
+          "59' J. Schöppner",
+          "63' Marcel Costly",
+          "92' Marvin Awuah"
         ],
         "cards": [],
         "lineups": {
