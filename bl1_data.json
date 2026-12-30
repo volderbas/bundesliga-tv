@@ -1,19 +1,16 @@
 {
-  "current_spieltag": 14,
+  "current_spieltag": 15,
   "spieltage": {
-    "14": [
+    "15": [
       {
-        "id": 83273,
-        "home": "FC Bayern München",
-        "away": "SV Werder Bremen",
+        "id": 83282,
+        "home": "Borussia Dortmund",
+        "away": "1. FSV Mainz 05",
         "score": "",
         "status": "SCHEDULED",
-        "date": "2026-12-18",
+        "date": "2027-01-08",
         "time": "20:30",
-        "goals": [
-          "13' Luis Díaz",
-          "66' D. Upamecano"
-        ],
+        "goals": [],
         "cards": [],
         "lineups": {
           "home": [],
@@ -21,20 +18,14 @@
         }
       },
       {
-        "id": 83275,
-        "home": "Bayer 04 Leverkusen",
-        "away": "Eintracht Frankfurt",
+        "id": 83283,
+        "home": "VfB Stuttgart",
+        "away": "FC Augsburg",
         "score": "",
         "status": "SCHEDULED",
-        "date": "2026-12-19",
+        "date": "2027-01-09",
         "time": "15:30",
-        "goals": [
-          "11' A. Moreira",
-          "82' P. Schick",
-          "88' A. Moreira",
-          "90' M. Pimpong",
-          "93' N. Tella"
-        ],
+        "goals": [],
         "cards": [],
         "lineups": {
           "home": [],
@@ -42,20 +33,14 @@
         }
       },
       {
-        "id": 83277,
-        "home": "FC Augsburg",
-        "away": "SC Paderborn 07",
+        "id": 83284,
+        "home": "TSG Hoffenheim",
+        "away": "SV 07 Elversberg",
         "score": "",
         "status": "SCHEDULED",
-        "date": "2026-12-19",
+        "date": "2027-01-09",
         "time": "15:30",
-        "goals": [
-          "20' S. Tigges",
-          "62' M. Gregoritsch",
-          "71' Jano ter Horst",
-          "75' A. Claude-Maurice",
-          "82' M. Pieringer"
-        ],
+        "goals": [],
         "cards": [],
         "lineups": {
           "home": [],
@@ -63,19 +48,14 @@
         }
       },
       {
-        "id": 83278,
-        "home": "1. FSV Mainz 05",
-        "away": "1. FC Köln",
+        "id": 83285,
+        "home": "Eintracht Frankfurt",
+        "away": "FC Schalke 04",
         "score": "",
         "status": "SCHEDULED",
-        "date": "2026-12-19",
+        "date": "2027-01-09",
         "time": "15:30",
-        "goals": [
-          "4' P. Tietz",
-          "11' S. Posch",
-          "21' S. El Mala",
-          "65' S. Sebulonsen"
-        ],
+        "goals": [],
         "cards": [],
         "lineups": {
           "home": [],
@@ -83,17 +63,14 @@
         }
       },
       {
-        "id": 83281,
-        "home": "SV 07 Elversberg",
-        "away": "Hamburger SV",
+        "id": 83288,
+        "home": "1. FC Köln",
+        "away": "SC Freiburg",
         "score": "",
         "status": "SCHEDULED",
-        "date": "2026-12-19",
+        "date": "2027-01-09",
         "time": "15:30",
-        "goals": [
-          "49' A. Grønbæk",
-          "52' Francis Onyeka"
-        ],
+        "goals": [],
         "cards": [],
         "lineups": {
           "home": [],
@@ -101,17 +78,29 @@
         }
       },
       {
-        "id": 83274,
-        "home": "RB Leipzig",
-        "away": "Borussia Dortmund",
+        "id": 83290,
+        "home": "SC Paderborn 07",
+        "away": "RB Leipzig",
         "score": "",
         "status": "SCHEDULED",
-        "date": "2026-12-19",
+        "date": "2027-01-09",
+        "time": "15:30",
+        "goals": [],
+        "cards": [],
+        "lineups": {
+          "home": [],
+          "away": []
+        }
+      },
+      {
+        "id": 83286,
+        "home": "Borussia Mönchengladbach",
+        "away": "FC Bayern München",
+        "score": "",
+        "status": "SCHEDULED",
+        "date": "2027-01-09",
         "time": "18:30",
-        "goals": [
-          "10' C. Nkunku",
-          "81' C. Nkunku"
-        ],
+        "goals": [],
         "cards": [],
         "lineups": {
           "home": [],
@@ -119,18 +108,14 @@
         }
       },
       {
-        "id": 83276,
-        "home": "SC Freiburg",
-        "away": "VfB Stuttgart",
+        "id": 83289,
+        "home": "SV Werder Bremen",
+        "away": "1. FC Union Berlin",
         "score": "",
         "status": "SCHEDULED",
-        "date": "2026-12-20",
+        "date": "2027-01-10",
         "time": "15:30",
-        "goals": [
-          "16' Y. Suzuki",
-          "48' M. Mittelstädt",
-          "94' K. Goto"
-        ],
+        "goals": [],
         "cards": [],
         "lineups": {
           "home": [],
@@ -138,40 +123,14 @@
         }
       },
       {
-        "id": 83279,
-        "home": "1. FC Union Berlin",
-        "away": "TSG Hoffenheim",
+        "id": 83287,
+        "home": "Hamburger SV",
+        "away": "Bayer 04 Leverkusen",
         "score": "",
         "status": "SCHEDULED",
-        "date": "2026-12-20",
+        "date": "2027-01-10",
         "time": "17:30",
-        "goals": [
-          "6' A. Daghim",
-          "14' A. Hložek",
-          "43' A. Daghim",
-          "64' Vladimir Coufal",
-          "79' T. Skarke",
-          "90' V. Lässig"
-        ],
-        "cards": [],
-        "lineups": {
-          "home": [],
-          "away": []
-        }
-      },
-      {
-        "id": 83280,
-        "home": "FC Schalke 04",
-        "away": "Borussia Mönchengladbach",
-        "score": "",
-        "status": "SCHEDULED",
-        "date": "2026-12-20",
-        "time": "19:30",
-        "goals": [
-          "30' Hee-Chan Hwang",
-          "50' T. Kleindienst",
-          "94' Mertcan Ayhan"
-        ],
+        "goals": [],
         "cards": [],
         "lineups": {
           "home": [],
