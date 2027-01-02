@@ -3,6 +3,47 @@
   "spieltage": {
     "16": [
       {
+        "id": 83765,
+        "home": "Karlsruher SC",
+        "away": "Dynamo Dresden",
+        "score": "",
+        "status": "SCHEDULED",
+        "date": "2026-12-19",
+        "time": "13:00",
+        "goals": [
+          "9' V. Vermeij",
+          "18' Ben Bobzien",
+          "26' M. Franke",
+          "48' R. Wagner",
+          "64' N. Eichinger",
+          "75' N. Eichinger",
+          "87' Aaron Riedel"
+        ],
+        "cards": [],
+        "lineups": {
+          "home": [],
+          "away": []
+        }
+      },
+      {
+        "id": 83757,
+        "home": "SV Darmstadt 98",
+        "away": "SpVgg Greuther Fürth",
+        "score": "",
+        "status": "SCHEDULED",
+        "date": "2026-12-20",
+        "time": "13:30",
+        "goals": [
+          "8' Marco Richter",
+          "14' Milan Smit"
+        ],
+        "cards": [],
+        "lineups": {
+          "home": [],
+          "away": []
+        }
+      },
+      {
         "id": 83760,
         "home": "1. FC Nürnberg",
         "away": "VfL Osnabrück",
@@ -79,29 +120,6 @@
         }
       },
       {
-        "id": 83765,
-        "home": "Karlsruher SC",
-        "away": "Dynamo Dresden",
-        "score": "",
-        "status": "SCHEDULED",
-        "date": "2026-12-19",
-        "time": "13:00",
-        "goals": [
-          "9' V. Vermeij",
-          "18' Ben Bobzien",
-          "26' M. Franke",
-          "48' R. Wagner",
-          "64' N. Eichinger",
-          "75' N. Eichinger",
-          "87' Aaron Riedel"
-        ],
-        "cards": [],
-        "lineups": {
-          "home": [],
-          "away": []
-        }
-      },
-      {
         "id": 83762,
         "home": "VfL Bochum",
         "away": "1. FC Magdeburg",
@@ -110,7 +128,7 @@
         "date": "2026-12-19",
         "time": "20:30",
         "goals": [
-          "46' M. Zukowski",
+          "46' M. Żukowski",
           "58' P. Hofmann",
           "65' Felipe Chávez",
           "68' C. Rasmussen",
@@ -156,24 +174,6 @@
           "31' Mário Sauer",
           "58' M. Hartel",
           "81' Husseyn Chakroun"
-        ],
-        "cards": [],
-        "lineups": {
-          "home": [],
-          "away": []
-        }
-      },
-      {
-        "id": 83757,
-        "home": "SV Darmstadt 98",
-        "away": "SpVgg Greuther Fürth",
-        "score": "",
-        "status": "SCHEDULED",
-        "date": "2026-12-20",
-        "time": "13:30",
-        "goals": [
-          "8' Marco Richter",
-          "14' Milan Smit"
         ],
         "cards": [],
         "lineups": {
